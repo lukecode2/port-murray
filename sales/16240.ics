@@ -19,11 +19,11 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sale-16240-20261127@port-murray
-DTSTAMP:20261129T181730Z
+DTSTAMP:20261129T183503Z
 SUMMARY:Ninja Estate Sale
 DTSTART;TZID=America/New_York:20261127T100000
 DTEND;TZID=America/New_York:20261127T160000
-LOCATION:9 Montgomery Ave\, Rocky Hill\, NJ\, 08553
+LOCATION:9 Montgomery Ave\, Rocky Hill\, NJ 08553
 DESCRIPTION:Please park at the Municipal Building next door.\nJoin us for 
  an exciting estate sale featuring a huge variety of items! Whether you're
   a collector\, bargain hunter\, reseller\, or simply looking for somethin
@@ -39,11 +39,11 @@ URL:https://www.estatesales.net/NJ/Rocky%20Hill/08553/5168544
 END:VEVENT
 BEGIN:VEVENT
 UID:sale-16240-20261128@port-murray
-DTSTAMP:20261129T181730Z
+DTSTAMP:20261129T183503Z
 SUMMARY:Ninja Estate Sale
 DTSTART;TZID=America/New_York:20261128T100000
 DTEND;TZID=America/New_York:20261128T160000
-LOCATION:9 Montgomery Ave\, Rocky Hill\, NJ\, 08553
+LOCATION:9 Montgomery Ave\, Rocky Hill\, NJ 08553
 DESCRIPTION:Please park at the Municipal Building next door.\nJoin us for 
  an exciting estate sale featuring a huge variety of items! Whether you're
   a collector\, bargain hunter\, reseller\, or simply looking for somethin
@@ -59,11 +59,11 @@ URL:https://www.estatesales.net/NJ/Rocky%20Hill/08553/5168544
 END:VEVENT
 BEGIN:VEVENT
 UID:sale-16240-20261129@port-murray
-DTSTAMP:20261129T181730Z
+DTSTAMP:20261129T183503Z
 SUMMARY:Ninja Estate Sale
 DTSTART;TZID=America/New_York:20261129T100000
 DTEND;TZID=America/New_York:20261129T160000
-LOCATION:9 Montgomery Ave\, Rocky Hill\, NJ\, 08553
+LOCATION:9 Montgomery Ave\, Rocky Hill\, NJ 08553
 DESCRIPTION:Please park at the Municipal Building next door.\nJoin us for 
  an exciting estate sale featuring a huge variety of items! Whether you're
   a collector\, bargain hunter\, reseller\, or simply looking for somethin

@@ -19,10 +19,10 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sale-16517-20261211@port-murray
-DTSTAMP:20261129T181730Z
+DTSTAMP:20261129T183503Z
 SUMMARY:Antiques Fine Furnishings Garden & Architect
 DTSTART;TZID=America/New_York:20261211T235900
-LOCATION:Stewartsville\, NJ\, 08886
+LOCATION:Stewartsville\, NJ 08886
 DESCRIPTION:Discover an extraordinary assortment of timeless treasures! Fe
  aturing beautiful Victorian and period furniture\, antique lighting\, sta
  ined and leaded glass windows\, primitives\, folk art\, Lalique and Muran

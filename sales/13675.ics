@@ -19,11 +19,11 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sale-13675-20261128@port-murray
-DTSTAMP:20261129T181730Z
+DTSTAMP:20261129T183503Z
 SUMMARY:What a Collection in Wharton! ~ Estate Sale
 DTSTART;TZID=America/New_York:20261128T100000
 DTEND;TZID=America/New_York:20261128T170000
-LOCATION:119 E. Central Ave.\, Wharton\, NJ\, 07885
+LOCATION:119 E. Central Ave.\, Wharton\, NJ 07885
 DESCRIPTION:We're back! Join us for\na final clearance\nat our\n'What a Co
  llection in Wharton\, NJ'\nsale!\nThis home is still filled with collecti
  bles of all kinds! Commemorative plates fill the walls of just about ever
@@ -44,11 +44,11 @@ URL:https://www.estatesales.net/NJ/Wharton/07885/5147355
 END:VEVENT
 BEGIN:VEVENT
 UID:sale-13675-20261129@port-murray
-DTSTAMP:20261129T181730Z
+DTSTAMP:20261129T183503Z
 SUMMARY:What a Collection in Wharton! ~ Estate Sale
 DTSTART;TZID=America/New_York:20261129T100000
 DTEND;TZID=America/New_York:20261129T170000
-LOCATION:119 E. Central Ave.\, Wharton\, NJ\, 07885
+LOCATION:119 E. Central Ave.\, Wharton\, NJ 07885
 DESCRIPTION:We're back! Join us for\na final clearance\nat our\n'What a Co
  llection in Wharton\, NJ'\nsale!\nThis home is still filled with collecti
  bles of all kinds! Commemorative plates fill the walls of just about ever

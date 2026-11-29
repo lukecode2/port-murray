@@ -19,11 +19,11 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sale-16512-20261129@port-murray
-DTSTAMP:20261129T181730Z
+DTSTAMP:20261129T183503Z
 SUMMARY:Amazing 3-Day Clinton Estate Sale—Everything Must Go!
 DTSTART;TZID=America/New_York:20261129T100000
 DTEND;TZID=America/New_York:20261129T150000
-LOCATION:6 Fawn Ridge Road\, Lebanon\, NJ\, 08833
+LOCATION:6 Fawn Ridge Road\, Lebanon\, NJ 08833
 DESCRIPTION:This sale features high end designer glass dining room table f
  rom the D & D building in NYC\, Crate and Barrel dining room chairs\, gla
  ss & marble round dining table with chairs\, Mason & Hamlin piano\, wroug

@@ -19,11 +19,11 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sale-16513-20261203@port-murray
-DTSTAMP:20261129T181730Z
+DTSTAMP:20261129T183503Z
 SUMMARY:Estate Sale Full Contents Loaded
 DTSTART;TZID=America/New_York:20261203T100000
 DTEND;TZID=America/New_York:20261203T160000
-LOCATION:East Hanover\, NJ\, 07936
+LOCATION:East Hanover\, NJ 07936
 DESCRIPTION:Estate Sale Full Contents Loaded\nVintage clothing\, collectib
  les\, kitchenware\, artwork\, antiques\, furniture throughout\, complete 
  contents\, lots of bric a brac.
@@ -31,11 +31,11 @@ URL:https://www.estatesales.net/NJ/East%20Hanover/07936/5175024
 END:VEVENT
 BEGIN:VEVENT
 UID:sale-16513-20261204@port-murray
-DTSTAMP:20261129T181730Z
+DTSTAMP:20261129T183503Z
 SUMMARY:Estate Sale Full Contents Loaded
 DTSTART;TZID=America/New_York:20261204T100000
 DTEND;TZID=America/New_York:20261204T160000
-LOCATION:East Hanover\, NJ\, 07936
+LOCATION:East Hanover\, NJ 07936
 DESCRIPTION:Estate Sale Full Contents Loaded\nVintage clothing\, collectib
  les\, kitchenware\, artwork\, antiques\, furniture throughout\, complete 
  contents\, lots of bric a brac.

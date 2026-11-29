@@ -19,10 +19,10 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sale-15971-20261209@port-murray
-DTSTAMP:20261129T181730Z
+DTSTAMP:20261129T183503Z
 SUMMARY:Millea Bros "SELECT" (Day 1 of 3)
 DTSTART;TZID=America/New_York:20261209T235900
-LOCATION:Boonton\, NJ\, 07005
+LOCATION:Boonton\, NJ 07005
 DESCRIPTION:Day 1 of 3: Modern Art & Design | African Art | Post-War & Con
  temporary Art - Offering a strong selection of Modern design\, including 
  Jacques Grange furniture from a Garance Rousseau private commission\, a r

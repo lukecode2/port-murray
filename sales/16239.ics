@@ -19,11 +19,11 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sale-16239-20261127@port-murray
-DTSTAMP:20261129T181730Z
+DTSTAMP:20261129T183503Z
 SUMMARY:One day huge sale thousands of crystals in Andover NJ
 DTSTART;TZID=America/New_York:20261127T090000
 DTEND;TZID=America/New_York:20261127T170000
-LOCATION:125 Main Street \, Andover\, NJ\, 07821
+LOCATION:125 Main Street \, Andover\, NJ 07821
 DESCRIPTION:THIS IS A NO-JOKE SALE.\nPictures say it a!!\nMASSIVE EVENT in
   the town of Andover. Made in the Shade is hosting a HUGE\, weekend sale 
  & a MUST-SEE estate sale in Andover\, New Jersey. Everything has been bro
@@ -45,11 +45,11 @@ URL:https://www.estatesales.net/NJ/Andover/07821/5173089
 END:VEVENT
 BEGIN:VEVENT
 UID:sale-16239-20261128@port-murray
-DTSTAMP:20261129T181730Z
+DTSTAMP:20261129T183503Z
 SUMMARY:One day huge sale thousands of crystals in Andover NJ
 DTSTART;TZID=America/New_York:20261128T100000
 DTEND;TZID=America/New_York:20261128T170000
-LOCATION:125 Main Street \, Andover\, NJ\, 07821
+LOCATION:125 Main Street \, Andover\, NJ 07821
 DESCRIPTION:THIS IS A NO-JOKE SALE.\nPictures say it a!!\nMASSIVE EVENT in
   the town of Andover. Made in the Shade is hosting a HUGE\, weekend sale 
  & a MUST-SEE estate sale in Andover\, New Jersey. Everything has been bro
@@ -71,11 +71,11 @@ URL:https://www.estatesales.net/NJ/Andover/07821/5173089
 END:VEVENT
 BEGIN:VEVENT
 UID:sale-16239-20261129@port-murray
-DTSTAMP:20261129T181730Z
+DTSTAMP:20261129T183503Z
 SUMMARY:One day huge sale thousands of crystals in Andover NJ
 DTSTART;TZID=America/New_York:20261129T100000
 DTEND;TZID=America/New_York:20261129T170000
-LOCATION:125 Main Street \, Andover\, NJ\, 07821
+LOCATION:125 Main Street \, Andover\, NJ 07821
 DESCRIPTION:THIS IS A NO-JOKE SALE.\nPictures say it a!!\nMASSIVE EVENT in
   the town of Andover. Made in the Shade is hosting a HUGE\, weekend sale 
  & a MUST-SEE estate sale in Andover\, New Jersey. Everything has been bro
