@@ -19,9 +19,9 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sale-14789-20261213@port-murray
-DTSTAMP:20261127T175448Z
+DTSTAMP:20261129T181730Z
 SUMMARY:Twelve Bids of Christmas\, Online Auction
-DTSTART;TZID=America/New_York:20261213T180000
+DTSTART;TZID=America/New_York:20261213T235900
 LOCATION:521 Richmond Road\, Bangor\, PA
 DESCRIPTION:Catalog – Bid Now !!\nTwelve Bids of Christmas – On-Line O
  NLY Auction\nDecember 13th @ 6pm\n300-lot Antiques Auction including: Woo

@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Port Murray//Sales//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+DTSTART:20070311T020000
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20071104T020000
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:sale-16517-20261211@port-murray
+DTSTAMP:20261129T181730Z
+SUMMARY:Antiques Fine Furnishings Garden & Architect
+DTSTART;TZID=America/New_York:20261211T235900
+LOCATION:Stewartsville\, NJ\, 08886
+DESCRIPTION:Discover an extraordinary assortment of timeless treasures! Fe
+ aturing beautiful Victorian and period furniture\, antique lighting\, sta
+ ined and leaded glass windows\, primitives\, folk art\, Lalique and Muran
+ o glass\, Roseville pottery\, decorative china\, 14K gold\, sterling and 
+ designer jewelry\, vintage comic books and much more!\nAn impressive sele
+ ction of garden and architectural pieces includes ornate cast iron benche
+ s\, wrought iron gates and fencing\, antique barn cupolas with weathervan
+ es\, decorative planters\, garden statuary and unique outdoor accents.\nW
+ hether you're a collector\, decorator\, dealer or simply appreciate the c
+ harm and craftsmanship of years gone by\, this auction offers something f
+ or everyone!\nYou really need to view this sale\, there is something for 
+ everyone!\nCall or email with any questions. \nVisit our website at www.d
+ ennisauction.com\nContact us at 908-859-3424 to arrange your private prev
+ iew.
+URL:https://www.estatesales.net/NJ/Stewartsville/08886/5174808
+END:VEVENT
+END:VCALENDAR
