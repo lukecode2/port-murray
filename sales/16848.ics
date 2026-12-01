@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Port Murray//Sales//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+DTSTART:20070311T020000
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20071104T020000
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:sale-16848-20261212@port-murray
+DTSTAMP:20261201T171451Z
+SUMMARY:Estate Sale by Vintage Market- ONE DAY Sale SPARTA
+DTSTART;TZID=America/New_York:20261212T100000
+DTEND;TZID=America/New_York:20261212T150000
+LOCATION:Sparta\, NJ\, 07871
+DESCRIPTION:One day sale in Sparta. lots of treasures at great prices!\nSi
+ gn up sheet on front door morning of sale\nTools\nRecords\nJewelry\nvinta
+ ge art\nkitchen aide mixer\nvintage games\ntool boxes\nskates\nsleds\nfur
+ niture\nstained glass\nhandmade blankets and quilts\nsewing notions\nvict
+ rola and records\nheaters\nfan\nwasher and dryer\nlawn mowers\nsnow blowe
+ r\nwalker\ncanes\nvintage cameras - film and digital\nvintage camcorder\n
+ the shadow - radio shows on tape\ncassette tapes\nsuperman sets\nfile cab
+ inets\nand more…….thanks for looking\nBring bags
+URL:https://www.estatesales.net/NJ/Sparta/07871/5177025
+END:VEVENT
+END:VCALENDAR
