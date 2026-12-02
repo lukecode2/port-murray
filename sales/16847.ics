@@ -19,11 +19,12 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sale-16847-20261215@port-murray
-DTSTAMP:20261201T171451Z
+DTSTAMP:20261202T172943Z
 SUMMARY:Pre-Christmas Live and Online Auction
 DTSTART;TZID=America/New_York:20261215T235900
-LOCATION:Mount Bethel\, PA 18343
-DESCRIPTION:
+LOCATION:Mount Bethel\, PA\, 18343
+DESCRIPTION:A fantastic auction of automobiles\, mid-century furnishings\,
+  audio equipment\, and much more.
 URL:https://www.estatesales.net/PA/Mount-Bethel/18343/5170380
 END:VEVENT
 END:VCALENDAR

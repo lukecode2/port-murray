@@ -19,24 +19,52 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sale-16843-20261205@port-murray
-DTSTAMP:20261201T171451Z
+DTSTAMP:20261202T172943Z
 SUMMARY:YARD/BARN CLEANOUT SALE: Pickers Paradise\, MCM Vintage\, Antiques
   and Lots of DIY Supplies!
 DTSTART;TZID=America/New_York:20261205T100000
 DTEND;TZID=America/New_York:20261205T150000
-LOCATION:Pittstown\, NJ 08867
-DESCRIPTION:Estate Sale
+LOCATION:Pittstown\, NJ\, 08867
+DESCRIPTION:Christmas decorations\nFarm gates\, livestock and poultry feed
+ ers and saddle racks\nLadders\n----------\nMCM and vintage tables\, chair
+ s and decor\nMirrors and framed artwork\, incl. Wyeth lithographs\nStangl
+ \, china\, copper cookware and glassware\nSmall home appliances and space
+  heaters\nVintage sewing machines and typewriters\n35mm slide projector\n
+ Antique violins\n----------\nPower and hand tools\nGarage storage systems
+  and tool storage bins\nReceptacles\, switches and plates\nStorm/screen d
+ oor and vintage wood doors\nAnderson window jams\nGlass\, ceramic and mar
+ ble tiles\n----------\nOutdoor and indoor light fixtures and lamps\n-----
+ -----\nPatio umbrella\nFreestanding hammock\nPool cover (20 x 40 pool)\, 
+ inflatables and TigerShark vacuum (and parts) w/caddy\nGarden/yard tools\
+ , hanging baskets and brackets\nHydrofarm grow lights\n----------\nBikes\
+ nLuggage and backpacks\nNordickTrack skier\, Soloflex\, and free weights\
+ nSnorkel\, snowshoe and skate gear\nPoker chip set\nFish and reptile tank
+ s\n----------\n2012 Audi Q5\n----------
 URL:https://www.estatesales.net/NJ/Pittstown/08867/5177100
 END:VEVENT
 BEGIN:VEVENT
 UID:sale-16843-20261206@port-murray
-DTSTAMP:20261201T171451Z
+DTSTAMP:20261202T172943Z
 SUMMARY:YARD/BARN CLEANOUT SALE: Pickers Paradise\, MCM Vintage\, Antiques
   and Lots of DIY Supplies!
 DTSTART;TZID=America/New_York:20261206T100000
 DTEND;TZID=America/New_York:20261206T150000
-LOCATION:Pittstown\, NJ 08867
-DESCRIPTION:Estate Sale
+LOCATION:Pittstown\, NJ\, 08867
+DESCRIPTION:Christmas decorations\nFarm gates\, livestock and poultry feed
+ ers and saddle racks\nLadders\n----------\nMCM and vintage tables\, chair
+ s and decor\nMirrors and framed artwork\, incl. Wyeth lithographs\nStangl
+ \, china\, copper cookware and glassware\nSmall home appliances and space
+  heaters\nVintage sewing machines and typewriters\n35mm slide projector\n
+ Antique violins\n----------\nPower and hand tools\nGarage storage systems
+  and tool storage bins\nReceptacles\, switches and plates\nStorm/screen d
+ oor and vintage wood doors\nAnderson window jams\nGlass\, ceramic and mar
+ ble tiles\n----------\nOutdoor and indoor light fixtures and lamps\n-----
+ -----\nPatio umbrella\nFreestanding hammock\nPool cover (20 x 40 pool)\, 
+ inflatables and TigerShark vacuum (and parts) w/caddy\nGarden/yard tools\
+ , hanging baskets and brackets\nHydrofarm grow lights\n----------\nBikes\
+ nLuggage and backpacks\nNordickTrack skier\, Soloflex\, and free weights\
+ nSnorkel\, snowshoe and skate gear\nPoker chip set\nFish and reptile tank
+ s\n----------\n2012 Audi Q5\n----------
 URL:https://www.estatesales.net/NJ/Pittstown/08867/5177100
 END:VEVENT
 END:VCALENDAR

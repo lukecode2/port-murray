@@ -19,10 +19,11 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sale-14670-20261206@port-murray
-DTSTAMP:20261201T171451Z
+DTSTAMP:20261202T172943Z
 SUMMARY:12-06-2026 Industrial Auction Stockertown\, Pa. (Stockertown\, PA)
 DTSTART;TZID=America/New_York:20261206T190100
-LOCATION:Items are located on Stockertown\, Pa. 18083
+LOCATION:Items are located on Stockertown\, Pa. 18083\, Stockertown\, PA\,
+  18083
 DESCRIPTION:ONLINE INDUSTRIAL EQUIPMENT & MACHINE SHOP AUCTION\n\nABSOLUTE
   AUCTION – EVERYTHING SELLS! NO MINIMUMS • NO RESERVES\n\nMarshall In
  dustrial Technologies\, Lehigh Valley Operations\, is relocating to a new
@@ -42,23 +43,27 @@ DESCRIPTION:ONLINE INDUSTRIAL EQUIPMENT & MACHINE SHOP AUCTION\n\nABSOLUTE
  -4pm\nThursday\, December 10\, 2026 from 9am-4pm\n\nIMPORTANT BUYER PICKU
  P & REMOVAL INFORMATION\n \nBuyers are responsible for providing all labo
  r\, equipment\, forklifts\, tools\, and transportation necessary to safel
- y remove their purchases from the building and property. \n\nTom Hall Auc
- tions will not provide forklifts\, equipment\, or labor assistance. \n\nP
- lease come fully prepared with adequate manpower and the appropriate equi
- pment to load and remove your purchases during the scheduled pickup dates
- \n\nNO shipping available for this auction. This is Pickup Only!\n\nHave 
- Something to Sell? We Can Help!\nReal Estate • Downsizing • Estates 
- • Business Liquidations • Estate Appraisals • Jewelry & Couture •
-  Motorcycle & Car Collections\n\nTom Hall Auctions Auction Terms: A 20% b
- uyer’s premium will be added to all winning bids.\n\nPayment Terms: For
-  invoices totaling less than $2\,500\, the credit card registered with th
- e online bidding platform will be charged automatically for the full invo
- ice amount at the conclusion of the auction.\n\nInvoices totaling $2\,500
-  or more must be paid by cash or wire transfer. All titled vehicles must 
- be paid by cash or wire transfer\, regardless of the invoice amount. The 
- payment threshold is based on the full invoice total\, including the buye
- r’s premium and any applicable sales tax.\n\nTom Hall Auctions\, Inc. (
- AU-1734)\n610-799-0808
+ y remove their purchases from the building and property.  \n\nNOTE: IMPOR
+ TANT UPDATE – INDUSTRIAL STEEL SHELVING & RACKING\n\nMarshall Industria
+ l Technologies has dismantled the industrial steel shelving and racking\,
+  and it is now ready for pickup.... Contrary to the original auction list
+ ing\, proof of insurance is no longer required for the pickup of these di
+ smantled items.\n\nTom Hall Auctions will not provide forklifts\, equipme
+ nt\, or labor assistance. \n\nPlease come fully prepared with adequate ma
+ npower and the appropriate equipment to load and remove your purchases du
+ ring the scheduled pickup dates\n\nNO shipping available for this auction
+ . This is Pickup Only!\n\nHave Something to Sell? We Can Help!\nReal Esta
+ te • Downsizing • Estates • Business Liquidations • Estate Apprai
+ sals • Jewelry & Couture • Motorcycle & Car Collections\n\nTom Hall A
+ uctions Auction Terms: A 20% buyer’s premium will be added to all winni
+ ng bids.\n\nPayment Terms: For invoices totaling less than $2\,500\, the 
+ credit card registered with the online bidding platform will be charged a
+ utomatically for the full invoice amount at the conclusion of the auction
+ .\n\nInvoices totaling $2\,500 or more must be paid by cash or wire trans
+ fer. All titled vehicles must be paid by cash or wire transfer\, regardle
+ ss of the invoice amount. The payment threshold is based on the full invo
+ ice total\, including the buyer’s premium and any applicable sales tax.
+ \n\nTom Hall Auctions\, Inc. (AU-1734)\n610-799-0808
 URL:https://hibid.com/catalog/795756
 END:VEVENT
 END:VCALENDAR

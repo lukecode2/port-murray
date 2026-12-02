@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Port Murray//Sales//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+DTSTART:20070311T020000
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20071104T020000
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:sale-17012-20261204@port-murray
+DTSTAMP:20261202T172943Z
+SUMMARY:Augusta Estate Sale
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+LOCATION:13 David Dr\, Augusta\, NJ\, 07822
+DESCRIPTION:Selling the contents of a lifelong collector of transportation
+  ephemera\, items\, etc along with antique toys & contents of home includ
+ ing John Deere tractor.
+URL:https://gsalr.com/augusta-estate-sale-augusta-nj-39010019.html
+END:VEVENT
+BEGIN:VEVENT
+UID:sale-17012-20261205@port-murray
+DTSTAMP:20261202T172943Z
+SUMMARY:Augusta Estate Sale
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+LOCATION:13 David Dr\, Augusta\, NJ\, 07822
+DESCRIPTION:Selling the contents of a lifelong collector of transportation
+  ephemera\, items\, etc along with antique toys & contents of home includ
+ ing John Deere tractor.
+URL:https://gsalr.com/augusta-estate-sale-augusta-nj-39010019.html
+END:VEVENT
+END:VCALENDAR

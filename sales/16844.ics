@@ -19,12 +19,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sale-16844-20261205@port-murray
-DTSTAMP:20261201T171451Z
+DTSTAMP:20261202T172943Z
 SUMMARY:MULTI ESTATES
 DTSTART;TZID=America/New_York:20261205T100000
 DTEND;TZID=America/New_York:20261205T150000
 LOCATION:Morristown\, NJ 07960
-DESCRIPTION:Moved Offsite To Warehouse
+DESCRIPTION:Round 2 of our multi estates sale moved to our location. Dozen
+ s of original artworks including Peter Max\, Dali\, Bernard Buffet. Glass
+ ware including Baccarat\, Tiffany\, Lalique. Fashion clothing\, purses an
+ d furs. Furniture including Henredon\, Wicker Works. Bonze sculptures. Co
+ llectibles including coins and baseball cards. Hundreds of Art and Coffee
+  Table books. A sale not to be missed.
 URL:https://www.estatesales.net/NJ/Morristown/07960/5177166
 END:VEVENT
 END:VCALENDAR
