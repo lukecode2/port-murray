@@ -19,17 +19,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sale-17146-20261216@port-murray
-DTSTAMP:20261202T172943Z
+DTSTAMP:20261203T171526Z
 SUMMARY:12/16/2026 December Online General (Nazareth\, PA)
 DTSTART;TZID=America/New_York:20261216T160100
-LOCATION:330 W. Moorestown Road\, Nazareth\, PA\, 18064
+LOCATION:330 W. Moorestown Road
 DESCRIPTION:December Onlline General Auction.\n\nPreview for this sale is 
- Tuesday\, December 15th from 12-5\n\nPick up dates/times are:\nThursday\,
-  Dec. 17th from 12-4\, Friday\, Dec. 17th from 9-4\n\nHelp will be availa
- ble for heavier items on these two days only. \nPlease call ahead to make
-  an appointment for pick ups (between 9-4 M-F) for the following week. \n
- Items MUST be picked up within one week of the close of the sale.  \nTher
- e are no weekend pickup times
+ Tuesday\, December 15th from 12-5\nVehicles will be available for preview
+  on Saturday\, Dec. 12 from 1-4\n\nPick up dates/times are:\nThursday\, D
+ ec. 17th from 12-4\, Friday\, Dec. 17th from 9-4\n\nHelp will be availabl
+ e for heavier items on these two days only. \nPlease call ahead to make a
+ n appointment for pick ups (between 9-4 M-F) for the following week. \nIt
+ ems MUST be picked up within one week of the close of the sale.  \nThere 
+ are no weekend pickup times
 URL:https://hibid.com/catalog/799743
 END:VEVENT
 END:VCALENDAR

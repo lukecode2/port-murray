@@ -19,11 +19,11 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sale-16846-20261205@port-murray
-DTSTAMP:20261202T172943Z
+DTSTAMP:20261203T171526Z
 SUMMARY:WHIPPANY SALE
 DTSTART;TZID=America/New_York:20261205T100000
 DTEND;TZID=America/New_York:20261205T160000
-LOCATION:Whippany\, NJ\, 07981
+LOCATION:Whippany\, NJ 07981
 DESCRIPTION:Please check back as we are just starting to set up\nJewelry\n
  Watches\nCoins\nThomas Kinkade Christmas trees\nHoliday decor\nPlates\nAr
  twork\nand much more
@@ -31,11 +31,11 @@ URL:https://www.estatesales.net/NJ/Whippany/07981/5177316
 END:VEVENT
 BEGIN:VEVENT
 UID:sale-16846-20261206@port-murray
-DTSTAMP:20261202T172943Z
+DTSTAMP:20261203T171526Z
 SUMMARY:WHIPPANY SALE
 DTSTART;TZID=America/New_York:20261206T100000
 DTEND;TZID=America/New_York:20261206T160000
-LOCATION:Whippany\, NJ\, 07981
+LOCATION:Whippany\, NJ 07981
 DESCRIPTION:Please check back as we are just starting to set up\nJewelry\n
  Watches\nCoins\nThomas Kinkade Christmas trees\nHoliday decor\nPlates\nAr
  twork\nand much more

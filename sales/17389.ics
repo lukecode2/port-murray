@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Port Murray//Sales//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+DTSTART:20070311T020000
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20071104T020000
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:sale-17389-20261208@port-murray
+DTSTAMP:20261203T171526Z
+SUMMARY:592-Nazareth Estate Auction #2 (Nazareth\, PA)
+DTSTART;TZID=America/New_York:20261208T180000
+LOCATION:Off Site\, Nazareth\, PA\, 18064
+DESCRIPTION:Step into a treasure trove of nostalgia\, timeless charm\, and
+  unique discoveries at our upcoming auction! Rediscover childhood favorit
+ es with vintage Atari and Nintendo gaming systems\, classic Barbie collec
+ tibles\, Marvel and DC comic books\, and a Bachmann Grinch-themed Whovill
+ e train set. Explore an impressive selection of decorative treasures\, in
+ cluding Lenox\, Lladró\, Goebel Hummel\, and Giuseppe Armani figurines\,
+  alongside collectible Pyrex and CorningWare\, beautiful vintage lighting
+ \, and distinctive furnishings from Ethan Allen and Harden. From an oak g
+ randfather clock and a vintage Kelvinator refrigerator to artwork\, glass
+ ware\, and stylish apparel\, this eclectic auction offers something for c
+ ollectors\, decorators\, and bargain hunters alike.
+URL:https://hibid.com/catalog/799815
+END:VEVENT
+END:VCALENDAR

@@ -19,11 +19,11 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sale-16842-20261205@port-murray
-DTSTAMP:20261202T172943Z
+DTSTAMP:20261203T171526Z
 SUMMARY:Budd Lake Treasures great for Women & Men
 DTSTART;TZID=America/New_York:20261205T090000
 DTEND;TZID=America/New_York:20261205T140000
-LOCATION:Budd Lake\, NJ\, 07828
+LOCATION:Budd Lake\, NJ 07828
 DESCRIPTION:Nice quality furniture\, Honda\, four wheeler with plow\, vint
  age Camaro\, RC cars\, NJ Devils\, items\, miscellaneous\, housewares\, a
  nd more!

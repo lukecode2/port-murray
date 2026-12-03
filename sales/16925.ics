@@ -18,8 +18,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:sale-16463-20261205@port-murray
-DTSTAMP:20261202T172943Z
+UID:sale-16925-20261205@port-murray
+DTSTAMP:20261203T171526Z
 SUMMARY:Lebanon Estate Sale: Russian & Fine Art\, Antiques\, Bronzes & 90s
   Collectibles
 DTSTART;TZID=America/New_York:20261205T100000
@@ -45,12 +45,11 @@ DESCRIPTION:Join us in Lebanon\, NJ for an exceptional estate sale featuri
  so find an assortment of general household goods\, tools\, women's clothi
  ng\, shoes\, designer handbags\, jewelry\, and fine perfumes. Cash is the
   preferred payment method for this sale.
-URL:https://estatesales.org/estate-sales/nj/lebanon/08833/lebanon-estate-s
- ale-russian-fine-2475878
+URL:https://garagesalefinder.com/s/N9CgP/lebanon-nj-08833
 END:VEVENT
 BEGIN:VEVENT
-UID:sale-16463-20261206@port-murray
-DTSTAMP:20261202T172943Z
+UID:sale-16925-20261206@port-murray
+DTSTAMP:20261203T171526Z
 SUMMARY:Lebanon Estate Sale: Russian & Fine Art\, Antiques\, Bronzes & 90s
   Collectibles
 DTSTART;TZID=America/New_York:20261206T100000
@@ -76,7 +75,6 @@ DESCRIPTION:Join us in Lebanon\, NJ for an exceptional estate sale featuri
  so find an assortment of general household goods\, tools\, women's clothi
  ng\, shoes\, designer handbags\, jewelry\, and fine perfumes. Cash is the
   preferred payment method for this sale.
-URL:https://estatesales.org/estate-sales/nj/lebanon/08833/lebanon-estate-s
- ale-russian-fine-2475878
+URL:https://garagesalefinder.com/s/N9CgP/lebanon-nj-08833
 END:VEVENT
 END:VCALENDAR

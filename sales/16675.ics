@@ -18,76 +18,11 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:sale-16675-20261201@port-murray
-DTSTAMP:20261202T172943Z
+UID:sale-16675-20261206@port-murray
+DTSTAMP:20261203T171526Z
 SUMMARY:Partial Contents of Beautiful Home in Madison By Appointment
-DTSTART;TZID=America/New_York:20261201T100000
-DTEND;TZID=America/New_York:20261201T150000
-LOCATION:Madison\, NJ 07940
-DESCRIPTION:~ ATLANTIC ESTATE SALE ~\nPARTIAL CONTENTS\nOF FABULOUS MADISO
- N HOME\nBY APPOINTMENT ONLY\nStarting Tuesday 12/1 at 10:00\nPlease Text 
- or Call (973)945-0165 For an Appointment Address and Any Additional Infor
- mation\nHigh End Furniture including Harmand Baby Grand Piano\, Broome St
- reet\, Dining Room Turquoise Laminated Chairs\, Custom Laminated Furnitur
- e\, Custom Green Upholstered Sectional (can be purchased now and picked u
- p or delivered in Jan)\, 4 Poster Mahogany Bed\, Mahogany Tiger Inlaid Bu
- reau\, Chinese Red Custom Dresser\, Custom Ottomans\, Navy Blue Upholster
- ed Queen Bed\, Cane Seat Mid Century Style Chairs\, Glass Desk\, Glass an
- d Brass Table\, Glass and Chrome Tables\, Lucite Counter Stools\, Rugs\, 
- Fabric\, Art Work\, Fixtures\, Stiga Ping Pong Table\, Playcraft Shuffleb
- oard Table\, Beautiful Kichen and Housewares\, High End Clothing and Acce
- ssories and more\nITEMS PICTURED CAN BE HELD USING VENMO OR ZELLE\nThank 
- You!\n-UPCOMING SALES-\nFri 12/4 - Sat 12/5\nContents of Beautiful Shore 
- Home\n2144 Village Road\nSea Girt\, NJ\n10:00 - 3:00\nDate TBD Contents S
- ummit\, NJ Home\nDate TBD Contents of Spring Lake\, NJ Home\nDate TBD Con
- tents\, of Chatham\, NJ Home\nDate TBD Contents of Montclair\, NJ Home\nD
- ate TBD Contents of Rumson\, NJ Home\nDate TBD Partial Contents of Madiso
- n\, NJ Home\nDate TBD Contents of Brielle\, NJ Home\nDate TBD Contents of
-  Maplewood\, NJ Home\nDate TBD Contents of South Orange\, NJ Home\nLIKE U
- S ON FACEBOOK FOR MOST RECENT UPDATES\nCathie Pacchia\nAtlantic Estate Sa
- les\, LLC\n(973)945-0165\nComplimentary Consults\nEstate\, Relocating\, R
- edecorating and Renovation Sales\nComplete Clean Outs and By Appointment 
- Sales also Available\nwww.AtlanticEstateSales.com
-URL:https://www.estatesales.net/NJ/Madison/07940/5175495
-END:VEVENT
-BEGIN:VEVENT
-UID:sale-16675-20261202@port-murray
-DTSTAMP:20261202T172943Z
-SUMMARY:Partial Contents of Beautiful Home in Madison By Appointment
-DTSTART;TZID=America/New_York:20261202T100000
-DTEND;TZID=America/New_York:20261202T150000
-LOCATION:Madison\, NJ 07940
-DESCRIPTION:~ ATLANTIC ESTATE SALE ~\nPARTIAL CONTENTS\nOF FABULOUS MADISO
- N HOME\nBY APPOINTMENT ONLY\nStarting Tuesday 12/1 at 10:00\nPlease Text 
- or Call (973)945-0165 For an Appointment Address and Any Additional Infor
- mation\nHigh End Furniture including Harmand Baby Grand Piano\, Broome St
- reet\, Dining Room Turquoise Laminated Chairs\, Custom Laminated Furnitur
- e\, Custom Green Upholstered Sectional (can be purchased now and picked u
- p or delivered in Jan)\, 4 Poster Mahogany Bed\, Mahogany Tiger Inlaid Bu
- reau\, Chinese Red Custom Dresser\, Custom Ottomans\, Navy Blue Upholster
- ed Queen Bed\, Cane Seat Mid Century Style Chairs\, Glass Desk\, Glass an
- d Brass Table\, Glass and Chrome Tables\, Lucite Counter Stools\, Rugs\, 
- Fabric\, Art Work\, Fixtures\, Stiga Ping Pong Table\, Playcraft Shuffleb
- oard Table\, Beautiful Kichen and Housewares\, High End Clothing and Acce
- ssories and more\nITEMS PICTURED CAN BE HELD USING VENMO OR ZELLE\nThank 
- You!\n-UPCOMING SALES-\nFri 12/4 - Sat 12/5\nContents of Beautiful Shore 
- Home\n2144 Village Road\nSea Girt\, NJ\n10:00 - 3:00\nDate TBD Contents S
- ummit\, NJ Home\nDate TBD Contents of Spring Lake\, NJ Home\nDate TBD Con
- tents\, of Chatham\, NJ Home\nDate TBD Contents of Montclair\, NJ Home\nD
- ate TBD Contents of Rumson\, NJ Home\nDate TBD Partial Contents of Madiso
- n\, NJ Home\nDate TBD Contents of Brielle\, NJ Home\nDate TBD Contents of
-  Maplewood\, NJ Home\nDate TBD Contents of South Orange\, NJ Home\nLIKE U
- S ON FACEBOOK FOR MOST RECENT UPDATES\nCathie Pacchia\nAtlantic Estate Sa
- les\, LLC\n(973)945-0165\nComplimentary Consults\nEstate\, Relocating\, R
- edecorating and Renovation Sales\nComplete Clean Outs and By Appointment 
- Sales also Available\nwww.AtlanticEstateSales.com
-URL:https://www.estatesales.net/NJ/Madison/07940/5175495
-END:VEVENT
-BEGIN:VEVENT
-UID:sale-16675-20261203@port-murray
-DTSTAMP:20261202T172943Z
-SUMMARY:Partial Contents of Beautiful Home in Madison By Appointment
-DTSTART;TZID=America/New_York:20261203T100000
+DTSTART;TZID=America/New_York:20261206T100000
+DTEND;TZID=America/New_York:20261206T140000
 LOCATION:Madison\, NJ 07940
 DESCRIPTION:~ ATLANTIC ESTATE SALE ~\nPARTIAL CONTENTS\nOF FABULOUS MADISO
  N HOME\nBY APPOINTMENT ONLY\nStarting Tuesday 12/1 at 10:00\nPlease Text 

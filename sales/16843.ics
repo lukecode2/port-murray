@@ -19,12 +19,12 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sale-16843-20261205@port-murray
-DTSTAMP:20261202T172943Z
+DTSTAMP:20261203T171526Z
 SUMMARY:YARD/BARN CLEANOUT SALE: Pickers Paradise\, MCM Vintage\, Antiques
   and Lots of DIY Supplies!
 DTSTART;TZID=America/New_York:20261205T100000
 DTEND;TZID=America/New_York:20261205T150000
-LOCATION:Pittstown\, NJ\, 08867
+LOCATION:Pittstown\, NJ 08867
 DESCRIPTION:Christmas decorations\nFarm gates\, livestock and poultry feed
  ers and saddle racks\nLadders\n----------\nMCM and vintage tables\, chair
  s and decor\nMirrors and framed artwork\, incl. Wyeth lithographs\nStangl
@@ -44,12 +44,12 @@ URL:https://www.estatesales.net/NJ/Pittstown/08867/5177100
 END:VEVENT
 BEGIN:VEVENT
 UID:sale-16843-20261206@port-murray
-DTSTAMP:20261202T172943Z
+DTSTAMP:20261203T171526Z
 SUMMARY:YARD/BARN CLEANOUT SALE: Pickers Paradise\, MCM Vintage\, Antiques
   and Lots of DIY Supplies!
 DTSTART;TZID=America/New_York:20261206T100000
 DTEND;TZID=America/New_York:20261206T150000
-LOCATION:Pittstown\, NJ\, 08867
+LOCATION:Pittstown\, NJ 08867
 DESCRIPTION:Christmas decorations\nFarm gates\, livestock and poultry feed
  ers and saddle racks\nLadders\n----------\nMCM and vintage tables\, chair
  s and decor\nMirrors and framed artwork\, incl. Wyeth lithographs\nStangl
