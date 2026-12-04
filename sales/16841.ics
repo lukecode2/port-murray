@@ -19,22 +19,28 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sale-16841-20261204@port-murray
-DTSTAMP:20261203T171526Z
+DTSTAMP:20261204T172308Z
 SUMMARY:Partial Contents Moving Sale Warren NJ
 DTSTART;TZID=America/New_York:20261204T093000
 DTEND;TZID=America/New_York:20261204T160000
-LOCATION:18 North Road \, Warren\, NJ 07059
-DESCRIPTION:Moving Sale
+LOCATION:18 North Road \, Warren\, NJ\, 07059
+DESCRIPTION:Beautiful rosewood dining room set\nLiving room furniture: sof
+ a chairs end table coffee table\nBedroom room furniture\nLots of househol
+ d items\nTools\nChina and glassware\nToys\nno Garage items\nBasement item
+ s
 URL:https://www.estatesales.net/NJ/Warren/07059/5178276
 END:VEVENT
 BEGIN:VEVENT
 UID:sale-16841-20261205@port-murray
-DTSTAMP:20261203T171526Z
+DTSTAMP:20261204T172308Z
 SUMMARY:Partial Contents Moving Sale Warren NJ
 DTSTART;TZID=America/New_York:20261205T093000
 DTEND;TZID=America/New_York:20261205T130000
-LOCATION:18 North Road \, Warren\, NJ 07059
-DESCRIPTION:Moving Sale
+LOCATION:18 North Road \, Warren\, NJ\, 07059
+DESCRIPTION:Beautiful rosewood dining room set\nLiving room furniture: sof
+ a chairs end table coffee table\nBedroom room furniture\nLots of househol
+ d items\nTools\nChina and glassware\nToys\nno Garage items\nBasement item
+ s
 URL:https://www.estatesales.net/NJ/Warren/07059/5178276
 END:VEVENT
 END:VCALENDAR

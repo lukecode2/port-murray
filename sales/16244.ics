@@ -19,10 +19,10 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sale-16244-20261211@port-murray
-DTSTAMP:20261203T171527Z
+DTSTAMP:20261204T172308Z
 SUMMARY:Millea Bros "SELECT" (Day 3 of 3)
 DTSTART;TZID=America/New_York:20261211T235900
-LOCATION:Boonton\, NJ 07005
+LOCATION:Boonton\, NJ\, 07005
 DESCRIPTION:Day 3 of 3: Continental Art\, Antiques & Silver | Impressionis
  t Art | European Modern Art & Design - Featuring a strong collection of C
  ontinental art and antiques\, including a large Romanesque limestone figu

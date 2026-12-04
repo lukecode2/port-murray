@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Port Murray//Sales//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+DTSTART:20070311T020000
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20071104T020000
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:sale-17476-20261205@port-murray
+DTSTAMP:20261204T172308Z
+SUMMARY:Garage Inside Sale
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+LOCATION:17 River Rd\, Washington\, NJ\, 07882
+DESCRIPTION:Date and Time:\nSaturday\, December  5\, 2026\n9:00 am - 3:00 
+ pm\nAddress:\n17 River Rd\, Washington\, NJ 07882\nDescription:\nhousehol
+ d\, mens/womens clothing\, dog/cat items\, costume jewelry\, many Christm
+ as items\, clothes and decorations\, books\, stepper machine\, bookends\,
+  glassware\, new items for gifts\, craft items\, 20lb bucket of pool life
+  chlorine tablets\, office supplies-binder clips\, file cards\, legal han
+ ging file folders\, pocket folders\, Honda car cover for 2008-2012\, digi
+ tal photo frames\, hand painted pictures (new)\, new in box train set\, t
+ wo oak veneer wall cabinets\, so much more.\nComments\nSign in\nto add a 
+ comment or ask a question about this post.\nAdd Comment\nSocial Share:
+URL:https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196475339
+END:VEVENT
+END:VCALENDAR

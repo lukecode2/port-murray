@@ -19,11 +19,11 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sale-17007-20261204@port-murray
-DTSTAMP:20261203T171526Z
+DTSTAMP:20261204T172308Z
 SUMMARY:Absolute Estate Sales of the Lehigh Valley
 DTSTART;TZID=America/New_York:20261204T090000
 DTEND;TZID=America/New_York:20261204T140000
-LOCATION:5893 Alexander Rd.\, Bethlehem\, PA 18017
+LOCATION:5893 Alexander Rd.\, Bethlehem\, PA\, 18017
 DESCRIPTION:*Disney collectibles\n*Huge Snoopy collection\n*Loads of costu
  me jewelery\n*Women's clothing and shoes\n*Purses\n*Eagles NFL memorabili
  a\n*Irving Kaye Co. Pool table\n*Large assortment of Barbie dolls\n*Beaut
@@ -37,11 +37,11 @@ URL:https://www.estatesales.net/PA/Bethlehem/18017/5179611
 END:VEVENT
 BEGIN:VEVENT
 UID:sale-17007-20261205@port-murray
-DTSTAMP:20261203T171526Z
+DTSTAMP:20261204T172308Z
 SUMMARY:Absolute Estate Sales of the Lehigh Valley
 DTSTART;TZID=America/New_York:20261205T090000
 DTEND;TZID=America/New_York:20261205T140000
-LOCATION:5893 Alexander Rd.\, Bethlehem\, PA 18017
+LOCATION:5893 Alexander Rd.\, Bethlehem\, PA\, 18017
 DESCRIPTION:*Disney collectibles\n*Huge Snoopy collection\n*Loads of costu
  me jewelery\n*Women's clothing and shoes\n*Purses\n*Eagles NFL memorabili
  a\n*Irving Kaye Co. Pool table\n*Large assortment of Barbie dolls\n*Beaut
@@ -55,11 +55,11 @@ URL:https://www.estatesales.net/PA/Bethlehem/18017/5179611
 END:VEVENT
 BEGIN:VEVENT
 UID:sale-17007-20261206@port-murray
-DTSTAMP:20261203T171526Z
+DTSTAMP:20261204T172308Z
 SUMMARY:Absolute Estate Sales of the Lehigh Valley
 DTSTART;TZID=America/New_York:20261206T100000
 DTEND;TZID=America/New_York:20261206T130000
-LOCATION:5893 Alexander Rd.\, Bethlehem\, PA 18017
+LOCATION:5893 Alexander Rd.\, Bethlehem\, PA\, 18017
 DESCRIPTION:*Disney collectibles\n*Huge Snoopy collection\n*Loads of costu
  me jewelery\n*Women's clothing and shoes\n*Purses\n*Eagles NFL memorabili
  a\n*Irving Kaye Co. Pool table\n*Large assortment of Barbie dolls\n*Beaut

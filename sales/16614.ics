@@ -19,10 +19,10 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sale-16614-20261214@port-murray
-DTSTAMP:20261203T171526Z
+DTSTAMP:20261204T172308Z
 SUMMARY:December 14th Online Auction (Pen Argyl\, PA)
 DTSTART;TZID=America/New_York:20261214T190200
-LOCATION:245 E. Main St. unit C.
+LOCATION:245 E. Main St. unit C.\, Pen Argyl\, PA\, 18072
 DESCRIPTION:Last Auction Of 2026\n\nmore lots to come
 URL:https://hibid.com/catalog/798779
 END:VEVENT

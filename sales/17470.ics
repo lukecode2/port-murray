@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Port Murray//Sales//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+DTSTART:20070311T020000
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20071104T020000
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:sale-17470-20261218@port-murray
+DTSTAMP:20261204T172308Z
+SUMMARY:The Real McCoy is in Mendham w/High End Decor
+DTSTART;TZID=America/New_York:20261218T090000
+DTEND;TZID=America/New_York:20261218T130000
+LOCATION:Mendham Township\, NJ\, 07945
+DESCRIPTION:Stunning Mendham Home Contents w/ High End Decor!\nSofa and Se
+ ctional\nMaitland Smith Tufted Leather Ottoman w/drawers\nHooker Console 
+ Table\nStanley Sideboard\nCustom Banquette w/Table and Chairs\nCustom Pil
+ lows\nBeautiful Rugs\nLots of Kitchen\, Decor and Holiday!\nTo save the s
+ ale dates\, tap Company Website\, open the Mendham sale\, and select Add 
+ to calendar.
+URL:https://www.estatesales.net/NJ/Mendham/07945/5175096
+END:VEVENT
+BEGIN:VEVENT
+UID:sale-17470-20261219@port-murray
+DTSTAMP:20261204T172308Z
+SUMMARY:The Real McCoy is in Mendham w/High End Decor
+DTSTART;TZID=America/New_York:20261219T090000
+DTEND;TZID=America/New_York:20261219T160000
+LOCATION:Mendham Township\, NJ\, 07945
+DESCRIPTION:Stunning Mendham Home Contents w/ High End Decor!\nSofa and Se
+ ctional\nMaitland Smith Tufted Leather Ottoman w/drawers\nHooker Console 
+ Table\nStanley Sideboard\nCustom Banquette w/Table and Chairs\nCustom Pil
+ lows\nBeautiful Rugs\nLots of Kitchen\, Decor and Holiday!\nTo save the s
+ ale dates\, tap Company Website\, open the Mendham sale\, and select Add 
+ to calendar.
+URL:https://www.estatesales.net/NJ/Mendham/07945/5175096
+END:VEVENT
+BEGIN:VEVENT
+UID:sale-17470-20261220@port-murray
+DTSTAMP:20261204T172308Z
+SUMMARY:The Real McCoy is in Mendham w/High End Decor
+DTSTART;TZID=America/New_York:20261220T100000
+DTEND;TZID=America/New_York:20261220T140000
+LOCATION:Mendham Township\, NJ\, 07945
+DESCRIPTION:Stunning Mendham Home Contents w/ High End Decor!\nSofa and Se
+ ctional\nMaitland Smith Tufted Leather Ottoman w/drawers\nHooker Console 
+ Table\nStanley Sideboard\nCustom Banquette w/Table and Chairs\nCustom Pil
+ lows\nBeautiful Rugs\nLots of Kitchen\, Decor and Holiday!\nTo save the s
+ ale dates\, tap Company Website\, open the Mendham sale\, and select Add 
+ to calendar.
+URL:https://www.estatesales.net/NJ/Mendham/07945/5175096
+END:VEVENT
+END:VCALENDAR

@@ -19,22 +19,22 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sale-16850-20261204@port-murray
-DTSTAMP:20261203T171526Z
+DTSTAMP:20261204T172308Z
 SUMMARY:Far Hills Grand Estate - Right on the Mountain
-DTSTART;TZID=America/New_York:20261204T090000
-DTEND;TZID=America/New_York:20261204T160000
-LOCATION:19 2 Heritage Ct\, Far Hills\, NJ 07931
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+LOCATION:19 2 Heritage Ct\, Far Hills\, NJ\, 07931
 DESCRIPTION:Grand Far Hills Estate with High End Furniture\, Rugs\, Crysta
  l and Storage Racks
 URL:https://gsalr.com/far-hills-grand-estate-far-hills-nj-39009423.html
 END:VEVENT
 BEGIN:VEVENT
 UID:sale-16850-20261205@port-murray
-DTSTAMP:20261203T171526Z
+DTSTAMP:20261204T172308Z
 SUMMARY:Far Hills Grand Estate - Right on the Mountain
-DTSTART;TZID=America/New_York:20261205T090000
-DTEND;TZID=America/New_York:20261205T160000
-LOCATION:19 2 Heritage Ct\, Far Hills\, NJ 07931
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+LOCATION:19 2 Heritage Ct\, Far Hills\, NJ\, 07931
 DESCRIPTION:Grand Far Hills Estate with High End Furniture\, Rugs\, Crysta
  l and Storage Racks
 URL:https://gsalr.com/far-hills-grand-estate-far-hills-nj-39009423.html

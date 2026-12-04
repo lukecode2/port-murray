@@ -18,14 +18,13 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:sale-16615-20261203@port-murray
-DTSTAMP:20261203T171527Z
-SUMMARY:November Fun Variety Auction (East Stroudsburg\, PA)
-DTSTART;TZID=America/New_York:20261203T200000
-LOCATION:.
-DESCRIPTION:All items are sold as-is\, as pictured\, with no guarantees ex
- pressed or implied. Any questions must be emailed to mandacompany@aol.com
-  prior to bidding.
-URL:https://hibid.com/catalog/798856
+UID:sale-17474-20261216@port-murray
+DTSTAMP:20261204T172308Z
+SUMMARY:December Jewels Timepieces and Collectibles
+DTSTART;TZID=America/New_York:20261216T235900
+LOCATION:Lambertville\, NJ\, 08530
+DESCRIPTION:A curated collection of fine jewelry\, timepieces\, decorative
+  arts and collectibles.
+URL:https://www.estatesales.net/NJ/Lambertville/08530/5182188
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Port Murray//Sales//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+DTSTART:20070311T020000
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20071104T020000
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:sale-16379-20261213@port-murray
+DTSTAMP:20261204T172308Z
+SUMMARY:12/13/2026 Online Only Onsite Stockertown\, PA (Stockertown\, PA)
+DTSTART;TZID=America/New_York:20261213T120100
+LOCATION:11 Main Street\n\, Stockertown\, PA\, 18083
+DESCRIPTION:Onsite online only auction! This means that we are selling the
+  contents from a house\, directly out of that house. Your pickup location
+  will be at the house at 11 Main St.\, Stockertown\, PA. (GPS might say E
+ aston\, PA. The home is located in Stockertown\, PA . adjacent to Forks T
+ ownship/Easton\, PA)\, \n\nPreview for vehicles is Saturday\, Dec. 12th f
+ rom 1-4 pm.\n\nPick-up is Monday\, December 14th from 9AM -4PM and Saturd
+ ay\, December 19th from 9AM - 2PM. ALSO\, items may be picked up between 
+ Tuesday\, December 15th thru Friday\, December 18th by appointment only. 
+ \n\nSPECIAL TERMS FOR AUTOMOBILES: A separate invoice will be sent requir
+ ing a ten percent (10%) deposit. Balance of purchase is due in cash or ce
+ rtified funds prior to title transfer\, to be completed within ten (10) d
+ ays of said auction.\n\nPlease note our handling fee for taking items to 
+ the shipper: $15 for first lot $5 for each additional lot\, we do not shi
+ p out of house\, please direct all shipping inquiries to The Packaging Pl
+ ace at 570.421.8048. If you wish to arrange your own shipping\, items wil
+ l need to be picked up during the two designated pick up days.
+URL:https://hibid.com/catalog/798058
+END:VEVENT
+END:VCALENDAR

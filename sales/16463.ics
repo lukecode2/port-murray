@@ -18,13 +18,13 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:sale-16925-20261205@port-murray
-DTSTAMP:20261203T171526Z
+UID:sale-16463-20261205@port-murray
+DTSTAMP:20261204T172308Z
 SUMMARY:Lebanon Estate Sale: Russian & Fine Art\, Antiques\, Bronzes & 90s
   Collectibles
 DTSTART;TZID=America/New_York:20261205T100000
 DTEND;TZID=America/New_York:20261205T160000
-LOCATION:Lebanon\, NJ\, 08833
+LOCATION:13 Glennon Farm Lane\, Lebanon\, NJ\, 08833
 DESCRIPTION:Join us in Lebanon\, NJ for an exceptional estate sale featuri
  ng a distinguished collection of fine art\, early American antiques\, and
   sought-after vintage pop culture collectibles. Highlights include magnif
@@ -45,16 +45,17 @@ DESCRIPTION:Join us in Lebanon\, NJ for an exceptional estate sale featuri
  so find an assortment of general household goods\, tools\, women's clothi
  ng\, shoes\, designer handbags\, jewelry\, and fine perfumes. Cash is the
   preferred payment method for this sale.
-URL:https://garagesalefinder.com/s/N9CgP/lebanon-nj-08833
+URL:https://estatesales.org/estate-sales/nj/lebanon/08833/lebanon-estate-s
+ ale-russian-fine-2475878
 END:VEVENT
 BEGIN:VEVENT
-UID:sale-16925-20261206@port-murray
-DTSTAMP:20261203T171526Z
+UID:sale-16463-20261206@port-murray
+DTSTAMP:20261204T172308Z
 SUMMARY:Lebanon Estate Sale: Russian & Fine Art\, Antiques\, Bronzes & 90s
   Collectibles
 DTSTART;TZID=America/New_York:20261206T100000
 DTEND;TZID=America/New_York:20261206T160000
-LOCATION:Lebanon\, NJ\, 08833
+LOCATION:13 Glennon Farm Lane\, Lebanon\, NJ\, 08833
 DESCRIPTION:Join us in Lebanon\, NJ for an exceptional estate sale featuri
  ng a distinguished collection of fine art\, early American antiques\, and
   sought-after vintage pop culture collectibles. Highlights include magnif
@@ -75,6 +76,7 @@ DESCRIPTION:Join us in Lebanon\, NJ for an exceptional estate sale featuri
  so find an assortment of general household goods\, tools\, women's clothi
  ng\, shoes\, designer handbags\, jewelry\, and fine perfumes. Cash is the
   preferred payment method for this sale.
-URL:https://garagesalefinder.com/s/N9CgP/lebanon-nj-08833
+URL:https://estatesales.org/estate-sales/nj/lebanon/08833/lebanon-estate-s
+ ale-russian-fine-2475878
 END:VEVENT
 END:VCALENDAR
