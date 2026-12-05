@@ -1,0 +1,80 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Port Murray//Sales//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+DTSTART:20070311T020000
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20071104T020000
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:sale-17798-20261215@port-murray
+DTSTAMP:20261205T171650Z
+SUMMARY:12-15-2026 NJ Estate House Contents (Bernardsville\, NJ)
+DTSTART;TZID=America/New_York:20261215T190100
+LOCATION:Items are located in Bernardsville\, NJ\, Bernardsville\, NJ\, 07
+ 924
+DESCRIPTION:Bernardsville\, NJ – Exceptional Estate Auction!\nFine Art 
+ • Elegant Furnishings • Sterling Silver • Decorative Arts • Art B
+ ooks & More!\n\nDiscover an exceptional collection of furnishings and dec
+ orative arts offered in this on-site auction at an impressive\, upscale N
+ ew Jersey residence. This sale features an outstanding selection of quali
+ ty furniture\, including Italia Coronado leather armchairs\, a heavily ca
+ rved oak triple trestle table\, beautifully upholstered spindle-back chai
+ rs\, and a variety of additional fine furnishings. Collectors and decorat
+ ors alike will appreciate the Victorian Majolica pieces\, Chinese relief 
+ dragon and figure vases\, sterling silver selections\, and a beautiful Ma
+ jolica cheese bell with underplate. Further highlights include an extensi
+ ve assortment of framed artwork and decorative mirrors\, area rugs\, wome
+ n's handbags and purses\, and an eclectic variety of glassware and decora
+ tive objects. Rounding out this diverse offering are large groupings of e
+ veryday household furnishings and accessories\, electronics\, and an asso
+ rtment of hardcover books. From distinctive statement pieces and traditio
+ nal furnishings to elegant decorative accents and practical household off
+ erings\, this auction presents a wonderful opportunity to discover qualit
+ y merchandise and unique treasures throughout this beautiful New Jersey h
+ ome.\n\nOnline Auction Closing:\n7 PM Tuesday\, December 15\, 2026\nBiddi
+ ng is open! www.tomhallauctions.com\n\nNo Preview for this auction.\n\nBu
+ yer Pickup & Removal:\nThursday\, December 17\, 2026 | 11 AM–3 PM\nFrid
+ ay\, December 18\, 2026 | 9AM–3 PM\nLocation: Bernardsville\, New Jerse
+ y\n\nAuction Pickup Location:\nLocated in Bernardsville\, NJ\, 07924   (N
+ OT Tom Hall Auctions)\n\nIMPORTANT: All items are located in Bernardsvill
+ e\, NJ\, 07924\, Approx. 1 hour east of Allentown Pa\, just off  Rt 287\,
+  NOT at Tom Hall Auctions in Schnecksville. Buyers MUST bring appropriate
+  help\, tools\, and equipment necessary to safely remove their purchases.
+  \n\nTom Hall Auctions staff is not responsible to dismantle or load any 
+ furniture.\nIMPORTANT – BUYER PICKUP BY APPOINTMENT ONLY\n\nThis home i
+ s located on a long\, shared private lane that also serves several other 
+ properties. To minimize traffic congestion and ensure pickup runs as smoo
+ thly and efficiently as possible\, all winning bidders must schedule a pi
+ ckup appointment through Shipping Saint.\n\nWinning bidders will receive 
+ a Shipping Saint scheduling link along with their paid buyer’s receipt\
+ , allowing them to quickly and easily select an available pickup time.\n\
+ nPlease arrive at your scheduled appointment time and be respectful of th
+ e neighboring properties.\n\nThank you for your cooperation and understan
+ ding!\n\nYes\, we have in-house shipping on smaller items\, lots\, and ar
+ twork. Items are shipped by our company directly to you. No furniture!\n\
+ nYears of packing and shipping experience\, we make it Quick. Easy. Done!
+ \n\nShipping questions: shipping@tomhallauctions.com\n\nOnline Bidding Te
+ rms\nMajor credit cards accepted. 20% Buyer’s Premium. No Sales Tax for
+  this auction.\n\nChecks and PayPal are not accepted.\n\nAt the Auctionee
+ r’s discretion\, wire transfer or cash may be required for certain purc
+ hases or invoices exceeding $1\,200\, particularly for jewelry purchases\
+ , new HiBid bidders or bidders new to Tom Hall Auctions. Valid identifica
+ tion may also be required.\n\nHave Something to Sell? We Can Help!\nReal 
+ Estate • Downsizing • Estates • Business Liquidations • Estate Ap
+ praisals • Jewelry & Couture • Motorcycle & Car Collections\n\nTom Ha
+ ll Auctions\, Inc. (AU-1734)\n610-799-0808\nTomHallAuctions.com
+URL:https://hibid.com/catalog/800481
+END:VEVENT
+END:VCALENDAR

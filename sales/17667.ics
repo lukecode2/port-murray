@@ -18,9 +18,9 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:sale-16841-20261204@port-murray
-DTSTAMP:20261204T172308Z
-SUMMARY:Partial Contents Moving Sale Warren NJ
+UID:sale-17667-20261204@port-murray
+DTSTAMP:20261205T171650Z
+SUMMARY:Huge Estate sale in Warren.
 DTSTART;TZID=America/New_York:20261204T093000
 DTEND;TZID=America/New_York:20261204T160000
 LOCATION:18 North Road \, Warren\, NJ\, 07059
@@ -31,9 +31,9 @@ DESCRIPTION:Beautiful rosewood dining room set\nLiving room furniture: sof
 URL:https://www.estatesales.net/NJ/Warren/07059/5178276
 END:VEVENT
 BEGIN:VEVENT
-UID:sale-16841-20261205@port-murray
-DTSTAMP:20261204T172308Z
-SUMMARY:Partial Contents Moving Sale Warren NJ
+UID:sale-17667-20261205@port-murray
+DTSTAMP:20261205T171650Z
+SUMMARY:Huge Estate sale in Warren.
 DTSTART;TZID=America/New_York:20261205T093000
 DTEND;TZID=America/New_York:20261205T130000
 LOCATION:18 North Road \, Warren\, NJ\, 07059

@@ -19,10 +19,10 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sale-17389-20261208@port-murray
-DTSTAMP:20261204T172308Z
+DTSTAMP:20261205T171650Z
 SUMMARY:592-Nazareth Estate Auction #2 (Nazareth\, PA)
 DTSTART;TZID=America/New_York:20261208T180000
-LOCATION:Off Site\, Nazareth\, PA\, 18064
+LOCATION:Off Site
 DESCRIPTION:Step into a treasure trove of nostalgia\, timeless charm\, and
   unique discoveries at our upcoming auction! Rediscover childhood favorit
  es with vintage Atari and Nintendo gaming systems\, classic Barbie collec

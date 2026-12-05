@@ -18,12 +18,12 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:sale-16844-20261205@port-murray
-DTSTAMP:20261204T172308Z
-SUMMARY:MULTI ESTATES
+UID:sale-17008-20261205@port-murray
+DTSTAMP:20261205T171650Z
+SUMMARY:Magnusson Multi Estates
 DTSTART;TZID=America/New_York:20261205T100000
 DTEND;TZID=America/New_York:20261205T150000
-LOCATION:162 Ridgedale Ave\, Morristown\, NJ\, 07960
+LOCATION:162 Ridgedale Ave\, Morristown\, NJ 07960
 DESCRIPTION:Round 2 of our multi estates sale moved to our location. Dozen
  s of original artworks including Peter Max\, Dali\, Bernard Buffet. Glass
  ware including Baccarat\, Tiffany\, Lalique. Fashion clothing\, purses an

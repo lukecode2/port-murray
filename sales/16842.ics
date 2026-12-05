@@ -19,11 +19,11 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sale-16842-20261205@port-murray
-DTSTAMP:20261204T172308Z
+DTSTAMP:20261205T171650Z
 SUMMARY:Budd Lake Treasures great for Women & Men
 DTSTART;TZID=America/New_York:20261205T090000
 DTEND;TZID=America/New_York:20261205T140000
-LOCATION:5 Academy Lane\, Budd Lake\, NJ\, 07828
+LOCATION:5 Academy Lane\, Budd Lake\, NJ 07828
 DESCRIPTION:Nice quality furniture\, Honda\, four wheeler with plow\, vint
  age Camaro\, RC cars\, NJ Devils\, items\, miscellaneous\, housewares\, a
  nd more!

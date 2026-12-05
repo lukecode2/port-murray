@@ -19,44 +19,44 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sale-17253-20261203@port-murray
-DTSTAMP:20261204T172308Z
+DTSTAMP:20261205T171650Z
 SUMMARY:Summit Sale By Appointment. Moving and All Must Go!
 DTSTART;TZID=America/New_York:20261203T100000
 DTEND;TZID=America/New_York:20261203T160000
-LOCATION:Summit\, NJ\, 07901
+LOCATION:Summit\, NJ 07901
 DESCRIPTION:If you see an item you would like to see please text Nicole at
   201-400-3569. Thanks!
 URL:https://www.estatesales.net/NJ/Summit/07901/5180925
 END:VEVENT
 BEGIN:VEVENT
 UID:sale-17253-20261204@port-murray
-DTSTAMP:20261204T172308Z
+DTSTAMP:20261205T171650Z
 SUMMARY:Summit Sale By Appointment. Moving and All Must Go!
 DTSTART;TZID=America/New_York:20261204T100000
 DTEND;TZID=America/New_York:20261204T160000
-LOCATION:Summit\, NJ\, 07901
+LOCATION:Summit\, NJ 07901
 DESCRIPTION:If you see an item you would like to see please text Nicole at
   201-400-3569. Thanks!
 URL:https://www.estatesales.net/NJ/Summit/07901/5180925
 END:VEVENT
 BEGIN:VEVENT
 UID:sale-17253-20261205@port-murray
-DTSTAMP:20261204T172308Z
+DTSTAMP:20261205T171650Z
 SUMMARY:Summit Sale By Appointment. Moving and All Must Go!
 DTSTART;TZID=America/New_York:20261205T100000
 DTEND;TZID=America/New_York:20261205T160000
-LOCATION:Summit\, NJ\, 07901
+LOCATION:Summit\, NJ 07901
 DESCRIPTION:If you see an item you would like to see please text Nicole at
   201-400-3569. Thanks!
 URL:https://www.estatesales.net/NJ/Summit/07901/5180925
 END:VEVENT
 BEGIN:VEVENT
 UID:sale-17253-20261206@port-murray
-DTSTAMP:20261204T172308Z
+DTSTAMP:20261205T171650Z
 SUMMARY:Summit Sale By Appointment. Moving and All Must Go!
 DTSTART;TZID=America/New_York:20261206T100000
 DTEND;TZID=America/New_York:20261206T160000
-LOCATION:Summit\, NJ\, 07901
+LOCATION:Summit\, NJ 07901
 DESCRIPTION:If you see an item you would like to see please text Nicole at
   201-400-3569. Thanks!
 URL:https://www.estatesales.net/NJ/Summit/07901/5180925
