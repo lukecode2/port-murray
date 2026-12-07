@@ -18,8 +18,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:sale-17668-20261213@port-murray
-DTSTAMP:20261205T171650Z
+UID:sale-17953-20261213@port-murray
+DTSTAMP:20261207T163415Z
 SUMMARY:1750 home filled with primitive and rustic treasures-- chicken coo
  p\, Log splitter\, housewares!
 DTSTART;TZID=America/New_York:20261213T160000
@@ -55,6 +55,6 @@ DESCRIPTION:Welcome\nHome\nto CTBids!  We put together an excellent select
  r! Download our new app in your app store today.\nWant to be the first to
   hear about our new sales?  Follow us on\nFacebook\n!\nOverwhelmed by you
  r belongings? Learn more about our services visit our\nwebsite\n!
-URL:https://www.estatesales.net/NJ/Glen-Gardner/08826/5182242
+URL:https://www.estatesales.net/NJ/Glen%20Gardner/08826/5182242
 END:VEVENT
 END:VCALENDAR

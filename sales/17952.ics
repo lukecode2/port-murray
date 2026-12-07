@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Port Murray//Sales//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+DTSTART:20070311T020000
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20071104T020000
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:sale-17952-20261212@port-murray
+DTSTAMP:20261207T163415Z
+SUMMARY:Ninja Estate Sale In Plainfield
+DTSTART;TZID=America/New_York:20261212T100000
+DTEND;TZID=America/New_York:20261212T160000
+LOCATION:Plainfield\, NJ\, 07062
+DESCRIPTION:Come join me\nSaturday & Sunday\, December 12th & 13th\nfor an
+  exciting estate sale hosted by\nNinja Estate Sales!\nThere is something 
+ for everyone\, and you won't want to miss this one! Come treasure hunting
+  and discover:\n✨ Great vintage furniture\n🪑 Tons of chairs\, mostly
+  bamboo\n🍳 Kitchen appliances and everyday necessities\n🧸 Toys and 
+ games\n📚 Books\n🎄 Holiday decorations and seasonal items\n👗 Most
+ ly women's clothing\n💎 Great collectibles and unique finds\n🛠️ To
+ ols\n🍽️ Beautiful china sets\n...and SO MUCH MORE!\nWhether you're a
+  collector\, reseller\, bargain hunter\, or just love finding unique trea
+ sures\, there's plenty to explore!\nEVERYTHING MUST GO!\nSo bring a frien
+ d\, spread the word\, and come find yourself a great deal!\nWe can't wait
+  to see you there!\nHosted by Ninja Estate Sales
+URL:https://www.estatesales.net/NJ/Plainfield/07062/5184675
+END:VEVENT
+BEGIN:VEVENT
+UID:sale-17952-20261213@port-murray
+DTSTAMP:20261207T163415Z
+SUMMARY:Ninja Estate Sale In Plainfield
+DTSTART;TZID=America/New_York:20261213T100000
+DTEND;TZID=America/New_York:20261213T160000
+LOCATION:Plainfield\, NJ\, 07062
+DESCRIPTION:Come join me\nSaturday & Sunday\, December 12th & 13th\nfor an
+  exciting estate sale hosted by\nNinja Estate Sales!\nThere is something 
+ for everyone\, and you won't want to miss this one! Come treasure hunting
+  and discover:\n✨ Great vintage furniture\n🪑 Tons of chairs\, mostly
+  bamboo\n🍳 Kitchen appliances and everyday necessities\n🧸 Toys and 
+ games\n📚 Books\n🎄 Holiday decorations and seasonal items\n👗 Most
+ ly women's clothing\n💎 Great collectibles and unique finds\n🛠️ To
+ ols\n🍽️ Beautiful china sets\n...and SO MUCH MORE!\nWhether you're a
+  collector\, reseller\, bargain hunter\, or just love finding unique trea
+ sures\, there's plenty to explore!\nEVERYTHING MUST GO!\nSo bring a frien
+ d\, spread the word\, and come find yourself a great deal!\nWe can't wait
+  to see you there!\nHosted by Ninja Estate Sales
+URL:https://www.estatesales.net/NJ/Plainfield/07062/5184675
+END:VEVENT
+END:VCALENDAR

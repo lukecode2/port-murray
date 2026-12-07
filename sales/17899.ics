@@ -18,12 +18,13 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:sale-17473-20261218@port-murray
-DTSTAMP:20261205T171650Z
+UID:sale-17899-20261218@port-murray
+DTSTAMP:20261207T163415Z
 SUMMARY:Art\, Silver & Jewelry
 DTSTART;TZID=America/New_York:20261218T235900
-LOCATION:Bridgewater\, NJ 08807
+LOCATION:1018 Buxton Rd\, Bridgewater\, NJ\, 08807
 DESCRIPTION:Art\, Silver & Jewelry
-URL:https://www.estatesales.net/NJ/Bridgewater/08807/5181828
+URL:https://estatesales.org/estate-sales/nj/bridgewater/08807/art-silver-j
+ ewelry-2477051
 END:VEVENT
 END:VCALENDAR
