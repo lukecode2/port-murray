@@ -19,11 +19,11 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sale-17470-20261218@port-murray
-DTSTAMP:20261207T163415Z
+DTSTAMP:20261207T170851Z
 SUMMARY:The Real McCoy is in Mendham w/High End Decor
 DTSTART;TZID=America/New_York:20261218T090000
 DTEND;TZID=America/New_York:20261218T130000
-LOCATION:Mendham Township\, NJ\, 07945
+LOCATION:Mendham Township\, NJ 07945
 DESCRIPTION:Stunning Mendham Home Contents w/ High End Decor!\nSofa and Se
  ctional\nMaitland Smith Tufted Leather Ottoman w/drawers\nHooker Console 
  Table\nStanley Sideboard\nCustom Banquette w/Table and Chairs\nCustom Pil
@@ -34,11 +34,11 @@ URL:https://www.estatesales.net/NJ/Mendham/07945/5175096
 END:VEVENT
 BEGIN:VEVENT
 UID:sale-17470-20261219@port-murray
-DTSTAMP:20261207T163415Z
+DTSTAMP:20261207T170851Z
 SUMMARY:The Real McCoy is in Mendham w/High End Decor
 DTSTART;TZID=America/New_York:20261219T090000
 DTEND;TZID=America/New_York:20261219T160000
-LOCATION:Mendham Township\, NJ\, 07945
+LOCATION:Mendham Township\, NJ 07945
 DESCRIPTION:Stunning Mendham Home Contents w/ High End Decor!\nSofa and Se
  ctional\nMaitland Smith Tufted Leather Ottoman w/drawers\nHooker Console 
  Table\nStanley Sideboard\nCustom Banquette w/Table and Chairs\nCustom Pil
@@ -49,11 +49,11 @@ URL:https://www.estatesales.net/NJ/Mendham/07945/5175096
 END:VEVENT
 BEGIN:VEVENT
 UID:sale-17470-20261220@port-murray
-DTSTAMP:20261207T163415Z
+DTSTAMP:20261207T170851Z
 SUMMARY:The Real McCoy is in Mendham w/High End Decor
 DTSTART;TZID=America/New_York:20261220T100000
 DTEND;TZID=America/New_York:20261220T140000
-LOCATION:Mendham Township\, NJ\, 07945
+LOCATION:Mendham Township\, NJ 07945
 DESCRIPTION:Stunning Mendham Home Contents w/ High End Decor!\nSofa and Se
  ctional\nMaitland Smith Tufted Leather Ottoman w/drawers\nHooker Console 
  Table\nStanley Sideboard\nCustom Banquette w/Table and Chairs\nCustom Pil

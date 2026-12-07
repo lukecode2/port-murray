@@ -19,11 +19,11 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sale-16848-20261212@port-murray
-DTSTAMP:20261207T163415Z
+DTSTAMP:20261207T170851Z
 SUMMARY:Estate Sale by Vintage Market- ONE DAY Sale SPARTA
 DTSTART;TZID=America/New_York:20261212T100000
 DTEND;TZID=America/New_York:20261212T150000
-LOCATION:Sparta\, NJ\, 07871
+LOCATION:Sparta\, NJ 07871
 DESCRIPTION:One day sale in Sparta. lots of treasures at great prices!\nSi
  gn up sheet on front door morning of sale\nTools\nRecords\nJewelry\nvinta
  ge art\nkitchen aide mixer\nvintage games\ntool boxes\nskates\nsleds\nfur

@@ -19,10 +19,10 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sale-17146-20261216@port-murray
-DTSTAMP:20261207T163415Z
+DTSTAMP:20261207T170851Z
 SUMMARY:12/16/2026 December Online General (Nazareth\, PA)
 DTSTART;TZID=America/New_York:20261216T160100
-LOCATION:330 W. Moorestown Road\, Nazareth\, PA\, 18064
+LOCATION:330 W. Moorestown Road
 DESCRIPTION:December Onlline General Auction.\n\nPreview for this sale is 
  Tuesday\, December 15th from 12-5\nVehicles will be available for preview
   on Saturday\, Dec. 12 from 1-4\n\nPick up dates/times are:\nThursday\, D

@@ -19,10 +19,10 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sale-16379-20261213@port-murray
-DTSTAMP:20261207T163415Z
+DTSTAMP:20261207T170851Z
 SUMMARY:12/13/2026 Online Only Onsite Stockertown\, PA (Stockertown\, PA)
 DTSTART;TZID=America/New_York:20261213T120100
-LOCATION:11 Main Street\n\, Stockertown\, PA\, 18083
+LOCATION:11 Main Street
 DESCRIPTION:Onsite online only auction! This means that we are selling the
   contents from a house\, directly out of that house. Your pickup location
   will be at the house at 11 Main St.\, Stockertown\, PA. (GPS might say E
