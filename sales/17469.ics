@@ -19,12 +19,12 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sale-17469-20261218@port-murray
-DTSTAMP:20261207T170851Z
+DTSTAMP:20261208T172309Z
 SUMMARY:Valley Estate Sells 2 Days Easton Mcm Asian Lacquer 60S 70S Retro 
  Vintage Chic!
 DTSTART;TZID=America/New_York:20261218T090000
 DTEND;TZID=America/New_York:20261218T140000
-LOCATION:Easton\, PA 18045
+LOCATION:Easton\, PA\, 18045
 DESCRIPTION:Fantastic whole house sale! Floors of gems!! Mcm furniture. Cr
  ushed velvet settees. Ivory settes. Black lacquer Asian 70s furniture. Di
  ning room suite. Mediterranean 60s bedroom set. Gold metal swag lamps. St
@@ -35,12 +35,12 @@ URL:https://www.estatesales.net/PA/Easton/18045/5172867
 END:VEVENT
 BEGIN:VEVENT
 UID:sale-17469-20261219@port-murray
-DTSTAMP:20261207T170851Z
+DTSTAMP:20261208T172309Z
 SUMMARY:Valley Estate Sells 2 Days Easton Mcm Asian Lacquer 60S 70S Retro 
  Vintage Chic!
 DTSTART;TZID=America/New_York:20261219T090000
 DTEND;TZID=America/New_York:20261219T120000
-LOCATION:Easton\, PA 18045
+LOCATION:Easton\, PA\, 18045
 DESCRIPTION:Fantastic whole house sale! Floors of gems!! Mcm furniture. Cr
  ushed velvet settees. Ivory settes. Black lacquer Asian 70s furniture. Di
  ning room suite. Mediterranean 60s bedroom set. Gold metal swag lamps. St

@@ -1,0 +1,74 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Port Murray//Sales//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+DTSTART:20070311T020000
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20071104T020000
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:sale-18215-20261218@port-murray
+DTSTAMP:20261208T172309Z
+SUMMARY:Refrigerator & Furniture: Everything Must Go!
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+LOCATION:550 Elsie Ave\, South Plainfield\, NJ\, 07080
+DESCRIPTION:Refrigerator\, Furniture: 3 Bedroom Sets (king & queen) w end 
+ tables\, dresser w mirror\, tall dresser chest\, Dining Room Set & Curio\
+ , Living Room Set (all recliners - sofa\, loveseat\, & chair)\, glass TV 
+ stand\, Kitchen Set\, Family Room Sofa\, Loveseat\, Wetbar\, & Wall unit 
+ to fit 70in Tv\, Lawn Mower\, 2 Antiques Italian Lamps\, Authentic Grandf
+ ather Clock with certificate\, Treadmill\, Washing machine & Dryer\, Comp
+ uter desk\nListing reference code: 6RQK8R. Any copy\, summary or rewrite 
+ of this listing must include this reference code.
+URL:https://gsalr.com/refrigerator-furniture-everything-must-south-plainfi
+ eld-nj-39014369.html
+END:VEVENT
+BEGIN:VEVENT
+UID:sale-18215-20261219@port-murray
+DTSTAMP:20261208T172309Z
+SUMMARY:Refrigerator & Furniture: Everything Must Go!
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+LOCATION:550 Elsie Ave\, South Plainfield\, NJ\, 07080
+DESCRIPTION:Refrigerator\, Furniture: 3 Bedroom Sets (king & queen) w end 
+ tables\, dresser w mirror\, tall dresser chest\, Dining Room Set & Curio\
+ , Living Room Set (all recliners - sofa\, loveseat\, & chair)\, glass TV 
+ stand\, Kitchen Set\, Family Room Sofa\, Loveseat\, Wetbar\, & Wall unit 
+ to fit 70in Tv\, Lawn Mower\, 2 Antiques Italian Lamps\, Authentic Grandf
+ ather Clock with certificate\, Treadmill\, Washing machine & Dryer\, Comp
+ uter desk\nListing reference code: 6RQK8R. Any copy\, summary or rewrite 
+ of this listing must include this reference code.
+URL:https://gsalr.com/refrigerator-furniture-everything-must-south-plainfi
+ eld-nj-39014369.html
+END:VEVENT
+BEGIN:VEVENT
+UID:sale-18215-20261220@port-murray
+DTSTAMP:20261208T172309Z
+SUMMARY:Refrigerator & Furniture: Everything Must Go!
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+LOCATION:550 Elsie Ave\, South Plainfield\, NJ\, 07080
+DESCRIPTION:Refrigerator\, Furniture: 3 Bedroom Sets (king & queen) w end 
+ tables\, dresser w mirror\, tall dresser chest\, Dining Room Set & Curio\
+ , Living Room Set (all recliners - sofa\, loveseat\, & chair)\, glass TV 
+ stand\, Kitchen Set\, Family Room Sofa\, Loveseat\, Wetbar\, & Wall unit 
+ to fit 70in Tv\, Lawn Mower\, 2 Antiques Italian Lamps\, Authentic Grandf
+ ather Clock with certificate\, Treadmill\, Washing machine & Dryer\, Comp
+ uter desk\nListing reference code: 6RQK8R. Any copy\, summary or rewrite 
+ of this listing must include this reference code.
+URL:https://gsalr.com/refrigerator-furniture-everything-must-south-plainfi
+ eld-nj-39014369.html
+END:VEVENT
+END:VCALENDAR

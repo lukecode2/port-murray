@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Port Murray//Sales//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+DTSTART:20070311T020000
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20071104T020000
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:sale-18209-20261211@port-murray
+DTSTAMP:20261208T172309Z
+SUMMARY:Estate Sale\, lots to go.
+DTSTART;TZID=America/New_York:20261211T090000
+DTEND;TZID=America/New_York:20261211T160000
+LOCATION:Basking Ridge\, NJ\, 07920
+DESCRIPTION:One not to miss. Many Asian items\, artwork\, silver\, books\,
+  some vintage clothing\, furniture\, lots of unique pieces. Outdoor wroug
+ ht iron furniture and garden pieces. Mercury glass\, brass candlesticks\,
+  old records... Kitchen items\, dishes\, glasses\, TV's perfect for "gami
+ ng." Sofa\, some upholstered chairs. lamps\, bedroom furniture. Nice secr
+ etary desk. Linen tablecloths and napkins\, old doilies\, some gently wor
+ n men's winter coats. Some older toys\, used baseballs and mitts. Ladies 
+ hats. A little bit of Christmas decorations. Several bolts of drapery/uph
+ olstery material. Friday and Saturday 9:00am to 4:00pm.
+URL:https://www.estatesales.net/NJ/Basking%20Ridge/07920/5185113
+END:VEVENT
+BEGIN:VEVENT
+UID:sale-18209-20261212@port-murray
+DTSTAMP:20261208T172309Z
+SUMMARY:Estate Sale\, lots to go.
+DTSTART;TZID=America/New_York:20261212T090000
+DTEND;TZID=America/New_York:20261212T160000
+LOCATION:Basking Ridge\, NJ\, 07920
+DESCRIPTION:One not to miss. Many Asian items\, artwork\, silver\, books\,
+  some vintage clothing\, furniture\, lots of unique pieces. Outdoor wroug
+ ht iron furniture and garden pieces. Mercury glass\, brass candlesticks\,
+  old records... Kitchen items\, dishes\, glasses\, TV's perfect for "gami
+ ng." Sofa\, some upholstered chairs. lamps\, bedroom furniture. Nice secr
+ etary desk. Linen tablecloths and napkins\, old doilies\, some gently wor
+ n men's winter coats. Some older toys\, used baseballs and mitts. Ladies 
+ hats. A little bit of Christmas decorations. Several bolts of drapery/uph
+ olstery material. Friday and Saturday 9:00am to 4:00pm.
+URL:https://www.estatesales.net/NJ/Basking%20Ridge/07920/5185113
+END:VEVENT
+END:VCALENDAR
