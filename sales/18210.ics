@@ -19,35 +19,35 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sale-18210-20261211@port-murray
-DTSTAMP:20261208T172309Z
+DTSTAMP:20261209T173934Z
 SUMMARY:Carrie'd Away Estate Sale
 DTSTART;TZID=America/New_York:20261211T110000
 DTEND;TZID=America/New_York:20261211T180000
 LOCATION:Boonton\, NJ\, 07005
 DESCRIPTION:If interested in any furniture\, please message me as they are
-  stored in a storage unit.\nPICTURES TO COME SOON!
+  stored in a storage unit.\nMORE PICTURES TO COME SOON!
 URL:https://www.estatesales.net/NJ/Boonton/07005/5185719
 END:VEVENT
 BEGIN:VEVENT
 UID:sale-18210-20261212@port-murray
-DTSTAMP:20261208T172309Z
+DTSTAMP:20261209T173934Z
 SUMMARY:Carrie'd Away Estate Sale
 DTSTART;TZID=America/New_York:20261212T100000
 DTEND;TZID=America/New_York:20261212T180000
 LOCATION:Boonton\, NJ\, 07005
 DESCRIPTION:If interested in any furniture\, please message me as they are
-  stored in a storage unit.\nPICTURES TO COME SOON!
+  stored in a storage unit.\nMORE PICTURES TO COME SOON!
 URL:https://www.estatesales.net/NJ/Boonton/07005/5185719
 END:VEVENT
 BEGIN:VEVENT
 UID:sale-18210-20261213@port-murray
-DTSTAMP:20261208T172309Z
+DTSTAMP:20261209T173934Z
 SUMMARY:Carrie'd Away Estate Sale
 DTSTART;TZID=America/New_York:20261213T100000
 DTEND;TZID=America/New_York:20261213T173000
 LOCATION:Boonton\, NJ\, 07005
 DESCRIPTION:If interested in any furniture\, please message me as they are
-  stored in a storage unit.\nPICTURES TO COME SOON!
+  stored in a storage unit.\nMORE PICTURES TO COME SOON!
 URL:https://www.estatesales.net/NJ/Boonton/07005/5185719
 END:VEVENT
 END:VCALENDAR

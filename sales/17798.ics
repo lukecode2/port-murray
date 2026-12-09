@@ -19,11 +19,10 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sale-17798-20261215@port-murray
-DTSTAMP:20261208T172309Z
+DTSTAMP:20261209T173934Z
 SUMMARY:12-15-2026 NJ Estate House Contents (Bernardsville\, NJ)
 DTSTART;TZID=America/New_York:20261215T220000
-LOCATION:Items are located in Bernardsville\, NJ\, Bernardsville\, NJ\, 07
- 924
+LOCATION:Items are located in Bernardsville\, NJ
 DESCRIPTION:Bernardsville\, NJ.\, 07924 – Exceptional Estate Auction!\nO
  nline Auction December 15\, 2026 at 7PM\nFine Art • Elegant Furnishings
   • Sterling Silver • Decorative Arts • Art Books and More!\nDiscove
