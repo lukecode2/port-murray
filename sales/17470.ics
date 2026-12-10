@@ -19,11 +19,11 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sale-17470-20261218@port-murray
-DTSTAMP:20261209T173934Z
+DTSTAMP:20261210T172014Z
 SUMMARY:The Real McCoy is in Mendham w/High End Decor
 DTSTART;TZID=America/New_York:20261218T090000
 DTEND;TZID=America/New_York:20261218T130000
-LOCATION:Mendham Township\, NJ\, 07945
+LOCATION:Mendham Township\, NJ 07945
 DESCRIPTION:Stunning Mendham Home Contents w/ High End Decor!\nLarge Frame
  d “Bacons New Map of London”\n68.50"L x 60"H Reproduction\nSofa and S
  ectional\nMaitland Smith Tufted Leather Ottoman w/drawers\nHooker Console
@@ -38,11 +38,11 @@ URL:https://www.estatesales.net/NJ/Mendham/07945/5175096
 END:VEVENT
 BEGIN:VEVENT
 UID:sale-17470-20261219@port-murray
-DTSTAMP:20261209T173934Z
+DTSTAMP:20261210T172014Z
 SUMMARY:The Real McCoy is in Mendham w/High End Decor
 DTSTART;TZID=America/New_York:20261219T090000
 DTEND;TZID=America/New_York:20261219T160000
-LOCATION:Mendham Township\, NJ\, 07945
+LOCATION:Mendham Township\, NJ 07945
 DESCRIPTION:Stunning Mendham Home Contents w/ High End Decor!\nLarge Frame
  d “Bacons New Map of London”\n68.50"L x 60"H Reproduction\nSofa and S
  ectional\nMaitland Smith Tufted Leather Ottoman w/drawers\nHooker Console
@@ -57,11 +57,11 @@ URL:https://www.estatesales.net/NJ/Mendham/07945/5175096
 END:VEVENT
 BEGIN:VEVENT
 UID:sale-17470-20261220@port-murray
-DTSTAMP:20261209T173934Z
+DTSTAMP:20261210T172014Z
 SUMMARY:The Real McCoy is in Mendham w/High End Decor
 DTSTART;TZID=America/New_York:20261220T100000
 DTEND;TZID=America/New_York:20261220T140000
-LOCATION:Mendham Township\, NJ\, 07945
+LOCATION:Mendham Township\, NJ 07945
 DESCRIPTION:Stunning Mendham Home Contents w/ High End Decor!\nLarge Frame
  d “Bacons New Map of London”\n68.50"L x 60"H Reproduction\nSofa and S
  ectional\nMaitland Smith Tufted Leather Ottoman w/drawers\nHooker Console

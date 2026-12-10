@@ -19,11 +19,11 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sale-18215-20261218@port-murray
-DTSTAMP:20261209T173934Z
+DTSTAMP:20261210T172014Z
 SUMMARY:Refrigerator & Furniture: Everything Must Go!
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-LOCATION:550 Elsie Ave\, South Plainfield\, NJ\, 07080
+LOCATION:550 Elsie Ave\, South Plainfield\, NJ 07080
 DESCRIPTION:Refrigerator\, Furniture: 3 Bedroom Sets (king & queen) w end 
  tables\, dresser w mirror\, tall dresser chest\, Dining Room Set & Curio\
  , Living Room Set (all recliners - sofa\, loveseat\, & chair)\, glass TV 
@@ -37,11 +37,11 @@ URL:https://gsalr.com/refrigerator-furniture-everything-must-south-plainfi
 END:VEVENT
 BEGIN:VEVENT
 UID:sale-18215-20261219@port-murray
-DTSTAMP:20261209T173934Z
+DTSTAMP:20261210T172014Z
 SUMMARY:Refrigerator & Furniture: Everything Must Go!
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-LOCATION:550 Elsie Ave\, South Plainfield\, NJ\, 07080
+LOCATION:550 Elsie Ave\, South Plainfield\, NJ 07080
 DESCRIPTION:Refrigerator\, Furniture: 3 Bedroom Sets (king & queen) w end 
  tables\, dresser w mirror\, tall dresser chest\, Dining Room Set & Curio\
  , Living Room Set (all recliners - sofa\, loveseat\, & chair)\, glass TV 
@@ -55,11 +55,11 @@ URL:https://gsalr.com/refrigerator-furniture-everything-must-south-plainfi
 END:VEVENT
 BEGIN:VEVENT
 UID:sale-18215-20261220@port-murray
-DTSTAMP:20261209T173934Z
+DTSTAMP:20261210T172014Z
 SUMMARY:Refrigerator & Furniture: Everything Must Go!
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-LOCATION:550 Elsie Ave\, South Plainfield\, NJ\, 07080
+LOCATION:550 Elsie Ave\, South Plainfield\, NJ 07080
 DESCRIPTION:Refrigerator\, Furniture: 3 Bedroom Sets (king & queen) w end 
  tables\, dresser w mirror\, tall dresser chest\, Dining Room Set & Curio\
  , Living Room Set (all recliners - sofa\, loveseat\, & chair)\, glass TV 

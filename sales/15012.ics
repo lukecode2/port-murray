@@ -18,16 +18,40 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:sale-15012-20261121@port-murray
-DTSTAMP:20261209T173934Z
+UID:sale-15012-20261211@port-murray
+DTSTAMP:20261210T172014Z
 SUMMARY:Estate sale
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261122
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
 LOCATION:9 Kinsington Road near Mount Airy
 DESCRIPTION:One not to miss. Many Asian items\, artwork\, silver\, books\,
   some vintage clothing\, furniture\, lots of unique pieces. Outdoor wroug
  ht iron furniture and garden pieces. Mercury glass\, brass candlesticks\,
-  saxophone\, old records and more...  Saturday only 9:00am to 2:00pm.
+  old records... Kitchen items\, dishes\, glasses\, TV's perfect for "gami
+ ng." Sofa\, some upholstered chairs. lamps\, bedroom furniture. Nice secr
+ etary desk. Linen tablecloths and napkins\, old doilies\, some gently wor
+ n men's winter coats. Some older toys\, used baseballs and mitts. Ladies 
+ hats. A little bit of Christmas decorations. Several bolts of drapery/uph
+ olstery material.       Friday and   Saturday 9:00am to 4:00pm.\n\,
+URL:https://www.craigslist.org/view/d/flemington-estate-sale/cLe4xrqawegk5
+ Fi9k7izXo
+END:VEVENT
+BEGIN:VEVENT
+UID:sale-15012-20261212@port-murray
+DTSTAMP:20261210T172014Z
+SUMMARY:Estate sale
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+LOCATION:9 Kinsington Road near Mount Airy
+DESCRIPTION:One not to miss. Many Asian items\, artwork\, silver\, books\,
+  some vintage clothing\, furniture\, lots of unique pieces. Outdoor wroug
+ ht iron furniture and garden pieces. Mercury glass\, brass candlesticks\,
+  old records... Kitchen items\, dishes\, glasses\, TV's perfect for "gami
+ ng." Sofa\, some upholstered chairs. lamps\, bedroom furniture. Nice secr
+ etary desk. Linen tablecloths and napkins\, old doilies\, some gently wor
+ n men's winter coats. Some older toys\, used baseballs and mitts. Ladies 
+ hats. A little bit of Christmas decorations. Several bolts of drapery/uph
+ olstery material.       Friday and   Saturday 9:00am to 4:00pm.\n\,
 URL:https://www.craigslist.org/view/d/flemington-estate-sale/cLe4xrqawegk5
  Fi9k7izXo
 END:VEVENT

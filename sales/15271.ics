@@ -19,11 +19,11 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sale-15271-20261212@port-murray
-DTSTAMP:20261209T173934Z
+DTSTAMP:20261210T172014Z
 SUMMARY:Califon Moving Sale
 DTSTART;TZID=America/New_York:20261212T100000
 DTEND;TZID=America/New_York:20261212T160000
-LOCATION:Califon\, NJ\, 07830
+LOCATION:Califon\, NJ 07830
 DESCRIPTION:CONTENTS OF HOME MOVING SALE\nDon’t miss out come browse sho
  p and take home a bargain!\nVintage sectional sofa\nVintage marble top co
  ffee table\nLiving room furniture\nDining table & chairs with china cabin
@@ -39,11 +39,11 @@ URL:https://www.estatesales.net/NJ/Califon/07830/5162499
 END:VEVENT
 BEGIN:VEVENT
 UID:sale-15271-20261213@port-murray
-DTSTAMP:20261209T173934Z
+DTSTAMP:20261210T172014Z
 SUMMARY:Califon Moving Sale
 DTSTART;TZID=America/New_York:20261213T100000
 DTEND;TZID=America/New_York:20261213T160000
-LOCATION:Califon\, NJ\, 07830
+LOCATION:Califon\, NJ 07830
 DESCRIPTION:CONTENTS OF HOME MOVING SALE\nDon’t miss out come browse sho
  p and take home a bargain!\nVintage sectional sofa\nVintage marble top co
  ffee table\nLiving room furniture\nDining table & chairs with china cabin

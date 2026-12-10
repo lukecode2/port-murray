@@ -1,0 +1,58 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Port Murray//Sales//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+DTSTART:20070311T020000
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20071104T020000
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:sale-18588-20261211@port-murray
+DTSTAMP:20261210T172014Z
+SUMMARY:Absolute Estate Sales of the Lehigh Valley
+DTSTART;TZID=America/New_York:20261211T090000
+DTEND;TZID=America/New_York:20261211T140000
+LOCATION:220 Park Ridge Dr.\, Easton\, PA\, 18040
+DESCRIPTION:*Green uranium glass collection\n*Women's clothing and shoes s
+ ize 8.5 & 9\n*Christmas decor\n*Electric fireplace\n*La-z-boy navy blue s
+ ectional sofa\n*Maple dresser and desk\n*3 Large artificial Christmas tre
+ es 🌲\n*Retro bamboo bar with 2 stools\n*Kitchenware\n*Laura Ashley- Jo
+ hnson Brothers- Petit fleur pattern dish set\n*Pyrex Cinderella Spring Bl
+ ossom bowls (2)\n*Patio furniture\n*Cd collection\n*Hotpoint refrigerator
+ \n*Size 6 never worn wedding gown\n*2 octagonal Vintage chain lamps 60s/7
+ 0s\n*Dining room set\n*Wicker and metal baker's rack\n*Small corner shelf
+ \n*Asian themed tea set\n*Linens\n*Jewelery\n*Yamaha EZ-EG digital guitar
+ \n*Antique Secretary desk/cabinet
+URL:https://www.estatesales.net/PA/Easton/18040/5188221
+END:VEVENT
+BEGIN:VEVENT
+UID:sale-18588-20261212@port-murray
+DTSTAMP:20261210T172014Z
+SUMMARY:Absolute Estate Sales of the Lehigh Valley
+DTSTART;TZID=America/New_York:20261212T090000
+DTEND;TZID=America/New_York:20261212T140000
+LOCATION:220 Park Ridge Dr.\, Easton\, PA\, 18040
+DESCRIPTION:*Green uranium glass collection\n*Women's clothing and shoes s
+ ize 8.5 & 9\n*Christmas decor\n*Electric fireplace\n*La-z-boy navy blue s
+ ectional sofa\n*Maple dresser and desk\n*3 Large artificial Christmas tre
+ es 🌲\n*Retro bamboo bar with 2 stools\n*Kitchenware\n*Laura Ashley- Jo
+ hnson Brothers- Petit fleur pattern dish set\n*Pyrex Cinderella Spring Bl
+ ossom bowls (2)\n*Patio furniture\n*Cd collection\n*Hotpoint refrigerator
+ \n*Size 6 never worn wedding gown\n*2 octagonal Vintage chain lamps 60s/7
+ 0s\n*Dining room set\n*Wicker and metal baker's rack\n*Small corner shelf
+ \n*Asian themed tea set\n*Linens\n*Jewelery\n*Yamaha EZ-EG digital guitar
+ \n*Antique Secretary desk/cabinet
+URL:https://www.estatesales.net/PA/Easton/18040/5188221
+END:VEVENT
+END:VCALENDAR
