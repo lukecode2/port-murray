@@ -19,19 +19,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sale-16848-20261212@port-murray
-DTSTAMP:20261210T172014Z
+DTSTAMP:20261211T172852Z
 SUMMARY:Estate Sale by Vintage Market- ONE DAY Sale SPARTA
 DTSTART;TZID=America/New_York:20261212T100000
 DTEND;TZID=America/New_York:20261212T150000
-LOCATION:Sparta\, NJ 07871
-DESCRIPTION:One day sale in Sparta. lots of treasures at great prices!\nSi
- gn up sheet on front door morning of sale\nTools\nRecords\nJewelry\nvinta
- ge art\nkitchen aide mixer\nvintage games\ntool boxes\nskates\nsleds\nfur
- niture\nstained glass\nhandmade blankets and quilts\nsewing notions\nvict
- rola and records\nheaters\nfan\nwasher and dryer\nlawn mowers\nsnow blowe
- r\nwalker\ncanes\nvintage cameras - film and digital\nvintage camcorder\n
- the shadow - radio shows on tape\ncassette tapes\nsuperman sets\nfile cab
- inets\nand more…….thanks for looking\nBring bags
+LOCATION:8 Balanced Rock Terrace\, Sparta\, NJ\, 07871
+DESCRIPTION:One day sale in Sparta. lots of treasures at great prices!\nTo
+ ols\nRecords\nJewelry\nvintage art\nkitchen aide mixer\nvintage games\nto
+ ol boxes\nskates\nsleds\nfurniture\nstained glass\nhandmade blankets and 
+ quilts\nsewing notions\nvictrola and records\nheaters\nfan\nwasher and dr
+ yer\nlawn mowers\nsnow blower\nwalker\ncanes\nvintage cameras - film and 
+ digital\nvintage camcorder\nthe shadow - radio shows on tape\ncassette ta
+ pes\nsuperman sets\nfile cabinets\nand more…….thanks for looking\nBri
+ ng bags
 URL:https://www.estatesales.net/NJ/Sparta/07871/5177025
 END:VEVENT
 END:VCALENDAR

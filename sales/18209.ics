@@ -19,11 +19,11 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sale-18209-20261211@port-murray
-DTSTAMP:20261210T172014Z
+DTSTAMP:20261211T172852Z
 SUMMARY:Estate Sale\, lots to go.
 DTSTART;TZID=America/New_York:20261211T090000
 DTEND;TZID=America/New_York:20261211T160000
-LOCATION:9 Kensington Road\, Basking Ridge\, NJ 07920
+LOCATION:9 Kensington Road\, Basking Ridge\, NJ\, 07920
 DESCRIPTION:One not to miss. Many Asian items\, artwork\, silver\, books\,
   some vintage clothing\, furniture\, lots of unique pieces. Outdoor wroug
  ht iron furniture and garden pieces. Mercury glass\, brass candlesticks\,
@@ -37,11 +37,11 @@ URL:https://www.estatesales.net/NJ/Basking%20Ridge/07920/5185113
 END:VEVENT
 BEGIN:VEVENT
 UID:sale-18209-20261212@port-murray
-DTSTAMP:20261210T172014Z
+DTSTAMP:20261211T172852Z
 SUMMARY:Estate Sale\, lots to go.
 DTSTART;TZID=America/New_York:20261212T090000
 DTEND;TZID=America/New_York:20261212T160000
-LOCATION:9 Kensington Road\, Basking Ridge\, NJ 07920
+LOCATION:9 Kensington Road\, Basking Ridge\, NJ\, 07920
 DESCRIPTION:One not to miss. Many Asian items\, artwork\, silver\, books\,
   some vintage clothing\, furniture\, lots of unique pieces. Outdoor wroug
  ht iron furniture and garden pieces. Mercury glass\, brass candlesticks\,

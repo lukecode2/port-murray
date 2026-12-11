@@ -1,0 +1,74 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Port Murray//Sales//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+DTSTART:20070311T020000
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20071104T020000
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:sale-18800-20261218@port-murray
+DTSTAMP:20261211T172852Z
+SUMMARY:Estate Sale - Large items Available!
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+LOCATION:550 Elsie Ave\, South Plainfield\, NJ\, 07080
+DESCRIPTION:Three Bedroom Sets w 2 night stands\,  Wardrobe & Dresser and 
+ Mirror - Mattress and Box Spring included\, 2 Living Room Sets\, TV Enter
+ tainment Center\, two TV stands\, Computer Desk\, Kitchen Set\, Refridger
+ ator\, Dining Room Set\, Washer & Dryer\, a Grandfather Clock - authentic
+ ated\, Nine Antiques Lamps\, Organ / Piano\, Patio Table\, Patio Wicker C
+ hairs\, dozen framed art\, and lots more!\nListing reference code: X505HJ
+ . Any copy\, summary or rewrite of this listing must include this referen
+ ce code.
+URL:https://gsalr.com/estate-sale-large-items-south-plainfield-nj-39016587
+ .html
+END:VEVENT
+BEGIN:VEVENT
+UID:sale-18800-20261219@port-murray
+DTSTAMP:20261211T172852Z
+SUMMARY:Estate Sale - Large items Available!
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+LOCATION:550 Elsie Ave\, South Plainfield\, NJ\, 07080
+DESCRIPTION:Three Bedroom Sets w 2 night stands\,  Wardrobe & Dresser and 
+ Mirror - Mattress and Box Spring included\, 2 Living Room Sets\, TV Enter
+ tainment Center\, two TV stands\, Computer Desk\, Kitchen Set\, Refridger
+ ator\, Dining Room Set\, Washer & Dryer\, a Grandfather Clock - authentic
+ ated\, Nine Antiques Lamps\, Organ / Piano\, Patio Table\, Patio Wicker C
+ hairs\, dozen framed art\, and lots more!\nListing reference code: X505HJ
+ . Any copy\, summary or rewrite of this listing must include this referen
+ ce code.
+URL:https://gsalr.com/estate-sale-large-items-south-plainfield-nj-39016587
+ .html
+END:VEVENT
+BEGIN:VEVENT
+UID:sale-18800-20261220@port-murray
+DTSTAMP:20261211T172852Z
+SUMMARY:Estate Sale - Large items Available!
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+LOCATION:550 Elsie Ave\, South Plainfield\, NJ\, 07080
+DESCRIPTION:Three Bedroom Sets w 2 night stands\,  Wardrobe & Dresser and 
+ Mirror - Mattress and Box Spring included\, 2 Living Room Sets\, TV Enter
+ tainment Center\, two TV stands\, Computer Desk\, Kitchen Set\, Refridger
+ ator\, Dining Room Set\, Washer & Dryer\, a Grandfather Clock - authentic
+ ated\, Nine Antiques Lamps\, Organ / Piano\, Patio Table\, Patio Wicker C
+ hairs\, dozen framed art\, and lots more!\nListing reference code: X505HJ
+ . Any copy\, summary or rewrite of this listing must include this referen
+ ce code.
+URL:https://gsalr.com/estate-sale-large-items-south-plainfield-nj-39016587
+ .html
+END:VEVENT
+END:VCALENDAR
