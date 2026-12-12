@@ -19,11 +19,11 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sale-16678-20261210@port-murray
-DTSTAMP:20261211T172852Z
+DTSTAMP:20261212T172300Z
 SUMMARY:TREASURE WITHIN
 DTSTART;TZID=America/New_York:20261210T100000
 DTEND;TZID=America/New_York:20261210T130000
-LOCATION:3 Hartwell Court\, Bridgewater\, NJ\, 08807
+LOCATION:3 Hartwell Court\, Bridgewater\, NJ 08807
 DESCRIPTION:✨ **UPSCALE ESTATE SALE – DON'T MISS THIS ONE!** ✨\nA li
  ttle bit of everything and SO much to discover!\n🏡 Upscale home furnis
  hings & treasures\n🔧 Tools\n🍽️ Kitchen items\n🎄 LOTS of Christ
@@ -36,11 +36,11 @@ URL:https://www.estatesales.net/NJ/Bridgewater/08807/5176683
 END:VEVENT
 BEGIN:VEVENT
 UID:sale-16678-20261211@port-murray
-DTSTAMP:20261211T172852Z
+DTSTAMP:20261212T172300Z
 SUMMARY:TREASURE WITHIN
 DTSTART;TZID=America/New_York:20261211T100000
 DTEND;TZID=America/New_York:20261211T140000
-LOCATION:3 Hartwell Court\, Bridgewater\, NJ\, 08807
+LOCATION:3 Hartwell Court\, Bridgewater\, NJ 08807
 DESCRIPTION:✨ **UPSCALE ESTATE SALE – DON'T MISS THIS ONE!** ✨\nA li
  ttle bit of everything and SO much to discover!\n🏡 Upscale home furnis
  hings & treasures\n🔧 Tools\n🍽️ Kitchen items\n🎄 LOTS of Christ
@@ -53,11 +53,11 @@ URL:https://www.estatesales.net/NJ/Bridgewater/08807/5176683
 END:VEVENT
 BEGIN:VEVENT
 UID:sale-16678-20261212@port-murray
-DTSTAMP:20261211T172852Z
+DTSTAMP:20261212T172300Z
 SUMMARY:TREASURE WITHIN
 DTSTART;TZID=America/New_York:20261212T100000
 DTEND;TZID=America/New_York:20261212T150000
-LOCATION:3 Hartwell Court\, Bridgewater\, NJ\, 08807
+LOCATION:3 Hartwell Court\, Bridgewater\, NJ 08807
 DESCRIPTION:✨ **UPSCALE ESTATE SALE – DON'T MISS THIS ONE!** ✨\nA li
  ttle bit of everything and SO much to discover!\n🏡 Upscale home furnis
  hings & treasures\n🔧 Tools\n🍽️ Kitchen items\n🎄 LOTS of Christ
@@ -70,11 +70,11 @@ URL:https://www.estatesales.net/NJ/Bridgewater/08807/5176683
 END:VEVENT
 BEGIN:VEVENT
 UID:sale-16678-20261213@port-murray
-DTSTAMP:20261211T172852Z
+DTSTAMP:20261212T172300Z
 SUMMARY:TREASURE WITHIN
 DTSTART;TZID=America/New_York:20261213T100000
 DTEND;TZID=America/New_York:20261213T150000
-LOCATION:3 Hartwell Court\, Bridgewater\, NJ\, 08807
+LOCATION:3 Hartwell Court\, Bridgewater\, NJ 08807
 DESCRIPTION:✨ **UPSCALE ESTATE SALE – DON'T MISS THIS ONE!** ✨\nA li
  ttle bit of everything and SO much to discover!\n🏡 Upscale home furnis
  hings & treasures\n🔧 Tools\n🍽️ Kitchen items\n🎄 LOTS of Christ

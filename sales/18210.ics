@@ -19,11 +19,11 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sale-18210-20261212@port-murray
-DTSTAMP:20261211T172852Z
+DTSTAMP:20261212T172300Z
 SUMMARY:Carrie'd Away Estate Sale
 DTSTART;TZID=America/New_York:20261212T100000
 DTEND;TZID=America/New_York:20261212T180000
-LOCATION:Boonton\, NJ\, 07005
+LOCATION:119 Kingsland Road\, Boonton\, NJ 07005
 DESCRIPTION:*Please note that we canceled for Friday. The sale will be Sat
  urday and Sunday. Apologies for any inconvenience.*\nIf interested in any
   furniture\, please message me as they are stored in a storage unit.\nMOR
@@ -32,11 +32,11 @@ URL:https://www.estatesales.net/NJ/Boonton/07005/5185719
 END:VEVENT
 BEGIN:VEVENT
 UID:sale-18210-20261213@port-murray
-DTSTAMP:20261211T172852Z
+DTSTAMP:20261212T172300Z
 SUMMARY:Carrie'd Away Estate Sale
 DTSTART;TZID=America/New_York:20261213T100000
 DTEND;TZID=America/New_York:20261213T180000
-LOCATION:Boonton\, NJ\, 07005
+LOCATION:119 Kingsland Road\, Boonton\, NJ 07005
 DESCRIPTION:*Please note that we canceled for Friday. The sale will be Sat
  urday and Sunday. Apologies for any inconvenience.*\nIf interested in any
   furniture\, please message me as they are stored in a storage unit.\nMOR

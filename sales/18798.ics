@@ -19,11 +19,11 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sale-18798-20261218@port-murray
-DTSTAMP:20261211T172852Z
+DTSTAMP:20261212T172300Z
 SUMMARY:Carrie'd Away Luxury & Designer Bag Sale
 DTSTART;TZID=America/New_York:20261218T110000
 DTEND;TZID=America/New_York:20261218T180000
-LOCATION:Boonton\, NJ\, 07005
+LOCATION:Boonton\, NJ 07005
 DESCRIPTION:AUTHENTIC GUARANTEED\nEvery item has been professionally authe
  nticated.\nAll bags over $500 come with certificate of authenticity.\nBag
   descriptions coming soon.
@@ -31,11 +31,11 @@ URL:https://www.estatesales.net/NJ/Boonton/07005/5189547
 END:VEVENT
 BEGIN:VEVENT
 UID:sale-18798-20261219@port-murray
-DTSTAMP:20261211T172852Z
+DTSTAMP:20261212T172300Z
 SUMMARY:Carrie'd Away Luxury & Designer Bag Sale
 DTSTART;TZID=America/New_York:20261219T100000
 DTEND;TZID=America/New_York:20261219T180000
-LOCATION:Boonton\, NJ\, 07005
+LOCATION:Boonton\, NJ 07005
 DESCRIPTION:AUTHENTIC GUARANTEED\nEvery item has been professionally authe
  nticated.\nAll bags over $500 come with certificate of authenticity.\nBag
   descriptions coming soon.
@@ -43,11 +43,11 @@ URL:https://www.estatesales.net/NJ/Boonton/07005/5189547
 END:VEVENT
 BEGIN:VEVENT
 UID:sale-18798-20261220@port-murray
-DTSTAMP:20261211T172852Z
+DTSTAMP:20261212T172300Z
 SUMMARY:Carrie'd Away Luxury & Designer Bag Sale
 DTSTART;TZID=America/New_York:20261220T100000
 DTEND;TZID=America/New_York:20261220T180000
-LOCATION:Boonton\, NJ\, 07005
+LOCATION:Boonton\, NJ 07005
 DESCRIPTION:AUTHENTIC GUARANTEED\nEvery item has been professionally authe
  nticated.\nAll bags over $500 come with certificate of authenticity.\nBag
   descriptions coming soon.

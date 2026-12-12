@@ -19,11 +19,11 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sale-18586-20261211@port-murray
-DTSTAMP:20261211T172852Z
+DTSTAMP:20261212T172300Z
 SUMMARY:Vintage and antique sale
 DTSTART;TZID=America/New_York:20261211T083000
-DTEND;TZID=America/New_York:20261211T140000
-LOCATION:5 Lime Rock Lane\, Califon\, NJ\, 07830
+DTEND;TZID=America/New_York:20261211T130000
+LOCATION:5 Lime Rock Lane\, Califon\, NJ 07830
 DESCRIPTION:Antique and vintage sale\, vintage toys\, Pyrex\, primitives\,
   records\, circus posters\, Civil War era newspapers\, advertising epheme
  ra\, Nintendo and Super Nintendo video games in the original boxes\, wood
@@ -36,11 +36,11 @@ URL:https://www.estatesales.net/NJ/Califon/07830/5188233
 END:VEVENT
 BEGIN:VEVENT
 UID:sale-18586-20261212@port-murray
-DTSTAMP:20261211T172852Z
+DTSTAMP:20261212T172300Z
 SUMMARY:Vintage and antique sale
-DTSTART;TZID=America/New_York:20261212T083000
+DTSTART;TZID=America/New_York:20261212T080000
 DTEND;TZID=America/New_York:20261212T150000
-LOCATION:5 Lime Rock Lane\, Califon\, NJ\, 07830
+LOCATION:5 Lime Rock Lane\, Califon\, NJ 07830
 DESCRIPTION:Antique and vintage sale\, vintage toys\, Pyrex\, primitives\,
   records\, circus posters\, Civil War era newspapers\, advertising epheme
  ra\, Nintendo and Super Nintendo video games in the original boxes\, wood

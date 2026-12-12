@@ -18,13 +18,14 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:sale-17899-20261218@port-murray
-DTSTAMP:20261211T172852Z
-SUMMARY:Art\, Silver & Jewelry
-DTSTART;TZID=America/New_York:20261218T235900
-LOCATION:1018 Buxton Rd\, Bridgewater\, NJ\, 08807
-DESCRIPTION:Art\, Silver & Jewelry
-URL:https://estatesales.org/estate-sales/nj/bridgewater/08807/art-silver-j
- ewelry-2477051
+UID:sale-19075-20261217@port-murray
+DTSTAMP:20261212T172300Z
+SUMMARY:All Brand New Tools Auction (East Stroudsburg\, PA)
+DTSTART;TZID=America/New_York:20261217T200000
+LOCATION:.\, East Stroudsburg\, PA\, 18302
+DESCRIPTION:All items are sold as-is\, as pictured\, with no guarantees ex
+ pressed or implied. Any questions must be emailed to mandacompany@aol.com
+  prior to bidding.
+URL:https://hibid.com/catalog/802589
 END:VEVENT
 END:VCALENDAR

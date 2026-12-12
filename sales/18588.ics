@@ -19,11 +19,11 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sale-18588-20261211@port-murray
-DTSTAMP:20261211T172852Z
+DTSTAMP:20261212T172300Z
 SUMMARY:Absolute Estate Sales of the Lehigh Valley
 DTSTART;TZID=America/New_York:20261211T090000
 DTEND;TZID=America/New_York:20261211T140000
-LOCATION:220 Park Ridge Dr.\, Easton\, PA\, 18040
+LOCATION:220 Park Ridge Dr.\, Easton\, PA 18040
 DESCRIPTION:*Green uranium glass collection\n*Women's clothing and shoes s
  ize 8.5 & 9\n*Christmas decor\n*Electric fireplace\n*La-z-boy navy blue s
  ectional sofa\n*Maple dresser and desk\n*3 Large artificial Christmas tre
@@ -38,11 +38,11 @@ URL:https://www.estatesales.net/PA/Easton/18040/5188221
 END:VEVENT
 BEGIN:VEVENT
 UID:sale-18588-20261212@port-murray
-DTSTAMP:20261211T172852Z
+DTSTAMP:20261212T172300Z
 SUMMARY:Absolute Estate Sales of the Lehigh Valley
 DTSTART;TZID=America/New_York:20261212T090000
 DTEND;TZID=America/New_York:20261212T140000
-LOCATION:220 Park Ridge Dr.\, Easton\, PA\, 18040
+LOCATION:220 Park Ridge Dr.\, Easton\, PA 18040
 DESCRIPTION:*Green uranium glass collection\n*Women's clothing and shoes s
  ize 8.5 & 9\n*Christmas decor\n*Electric fireplace\n*La-z-boy navy blue s
  ectional sofa\n*Maple dresser and desk\n*3 Large artificial Christmas tre

@@ -19,11 +19,11 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sale-18800-20261218@port-murray
-DTSTAMP:20261211T172852Z
+DTSTAMP:20261212T172300Z
 SUMMARY:Estate Sale - Large items Available!
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-LOCATION:550 Elsie Ave\, South Plainfield\, NJ\, 07080
+LOCATION:550 Elsie Ave\, South Plainfield\, NJ 07080
 DESCRIPTION:Three Bedroom Sets w 2 night stands\,  Wardrobe & Dresser and 
  Mirror - Mattress and Box Spring included\, 2 Living Room Sets\, TV Enter
  tainment Center\, two TV stands\, Computer Desk\, Kitchen Set\, Refridger
@@ -37,11 +37,11 @@ URL:https://gsalr.com/estate-sale-large-items-south-plainfield-nj-39016587
 END:VEVENT
 BEGIN:VEVENT
 UID:sale-18800-20261219@port-murray
-DTSTAMP:20261211T172852Z
+DTSTAMP:20261212T172300Z
 SUMMARY:Estate Sale - Large items Available!
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-LOCATION:550 Elsie Ave\, South Plainfield\, NJ\, 07080
+LOCATION:550 Elsie Ave\, South Plainfield\, NJ 07080
 DESCRIPTION:Three Bedroom Sets w 2 night stands\,  Wardrobe & Dresser and 
  Mirror - Mattress and Box Spring included\, 2 Living Room Sets\, TV Enter
  tainment Center\, two TV stands\, Computer Desk\, Kitchen Set\, Refridger
@@ -55,11 +55,11 @@ URL:https://gsalr.com/estate-sale-large-items-south-plainfield-nj-39016587
 END:VEVENT
 BEGIN:VEVENT
 UID:sale-18800-20261220@port-murray
-DTSTAMP:20261211T172852Z
+DTSTAMP:20261212T172300Z
 SUMMARY:Estate Sale - Large items Available!
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-LOCATION:550 Elsie Ave\, South Plainfield\, NJ\, 07080
+LOCATION:550 Elsie Ave\, South Plainfield\, NJ 07080
 DESCRIPTION:Three Bedroom Sets w 2 night stands\,  Wardrobe & Dresser and 
  Mirror - Mattress and Box Spring included\, 2 Living Room Sets\, TV Enter
  tainment Center\, two TV stands\, Computer Desk\, Kitchen Set\, Refridger

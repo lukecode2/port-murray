@@ -19,11 +19,11 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sale-17952-20261212@port-murray
-DTSTAMP:20261211T172852Z
+DTSTAMP:20261212T172300Z
 SUMMARY:Ninja Estate Sale In Plainfield
 DTSTART;TZID=America/New_York:20261212T100000
 DTEND;TZID=America/New_York:20261212T160000
-LOCATION:Plainfield\, NJ 07062
+LOCATION:23 Netherwood Ave\, Plainfield\, Plainfield\, NJ\, 07062
 DESCRIPTION:Come join me\nSaturday & Sunday\, December 12th & 13th\nfor an
   exciting estate sale hosted by\nNinja Estate Sales!\nThere is something 
  for everyone\, and you won't want to miss this one! Come treasure hunting
@@ -40,11 +40,11 @@ URL:https://www.estatesales.net/NJ/Plainfield/07062/5184675
 END:VEVENT
 BEGIN:VEVENT
 UID:sale-17952-20261213@port-murray
-DTSTAMP:20261211T172852Z
+DTSTAMP:20261212T172300Z
 SUMMARY:Ninja Estate Sale In Plainfield
 DTSTART;TZID=America/New_York:20261213T100000
 DTEND;TZID=America/New_York:20261213T160000
-LOCATION:Plainfield\, NJ 07062
+LOCATION:23 Netherwood Ave\, Plainfield\, Plainfield\, NJ\, 07062
 DESCRIPTION:Come join me\nSaturday & Sunday\, December 12th & 13th\nfor an
   exciting estate sale hosted by\nNinja Estate Sales!\nThere is something 
  for everyone\, and you won't want to miss this one! Come treasure hunting
