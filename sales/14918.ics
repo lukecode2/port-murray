@@ -19,9 +19,9 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sale-14918-20261217@port-murray
-DTSTAMP:20261213T172540Z
+DTSTAMP:20261214T172513Z
 SUMMARY:Court Ordered Liquidation of Clinical Laboratory (Piscataway\, NJ)
-DTSTART;TZID=America/New_York:20261217T161800
+DTSTART;TZID=America/New_York:20261217T161900
 LOCATION:Piscataway\, NJ
 DESCRIPTION:Description\nAn extensive offering of clinical laboratory equi
  pment\, medical diagnostic systems\, analytical instruments\, molecular t
