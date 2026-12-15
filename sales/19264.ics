@@ -19,15 +19,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sale-19264-20261219@port-murray
-DTSTAMP:20261214T172513Z
+DTSTAMP:20261215T172026Z
 SUMMARY:Estate Sale
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-LOCATION:4 Courter Ln\, East Hanover\, NJ\, 07936
-DESCRIPTION:Dining Room Set\nJewelry\nGlassware\nPottery\nDecorations\nLam
- ps\nClothing (Womens)\nMemorabilia\nChina Cabinets\nChina\nTools\nGrandfa
- ther Clock\nFurniture\nListing reference code: ATT40V. Any copy\, summary
-  or rewrite of this listing must include this reference code.
+LOCATION:4 Courter Ln\, East Hanover\, NJ 07936
+DESCRIPTION: Sat\, Dec 19\, 2026 Dining Room Set Jewelry Vintage Items Gla
+ ssware Pottery Decorations Lamps Clothing (Womens) Memorabilia China Cabi
+ nets China Tools Grandfather Clock Furniture Garage/Yard Sale in East Han
+ over Sale date: Saturday\, December 19\, 2026 Post date: Sunday\, Decembe
+ r 13\, 2026 ▻ Details ♥
 URL:https://gsalr.com/estate-sale-east-hanover-nj-39018091.html
 END:VEVENT
 END:VCALENDAR
