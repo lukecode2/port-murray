@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Port Murray//Sales//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+DTSTART:20070311T020000
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20071104T020000
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:sale-19554-20261219@port-murray
+DTSTAMP:20261216T172830Z
+SUMMARY:Sutton Woods - Chatham\, NJ Estate Sale
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+LOCATION:103 Riveredge Dr\, Chatham Township\, NJ\, 07928
+DESCRIPTION:Estate Sale in Sutton Woods community of Chatham\, NJ.\nEveryt
+ hing must go.\nSaturday\, December 19th\, 7am - 2pm\nFurniture\, tools\, 
+ ship models with display cases\, 4-piece Drexel bedroom set\, desks\, dre
+ ssers\, filing cabinets\, sofas\, workbenches\, filing cabinets\, 65" sma
+ rt TV.\nMore items for sale than are pictured!
+URL:https://estatesales.org/estate-sales/nj/chatham-township/07928/sutton-
+ woods-chatham-nj-estate-2478437
+END:VEVENT
+END:VCALENDAR

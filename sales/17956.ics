@@ -19,22 +19,48 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sale-17956-20261218@port-murray
-DTSTAMP:20261215T172026Z
+DTSTAMP:20261216T172830Z
 SUMMARY:Martinsville NJ
 DTSTART;TZID=America/New_York:20261218T093000
 DTEND;TZID=America/New_York:20261218T150000
-LOCATION:Martinsville\, NJ 08836
-DESCRIPTION:Please check back
+LOCATION:Martinsville\, NJ\, 08836
+DESCRIPTION:Furniture\nAntique Furniture Pieces\nBlanket Chests\nCedar-Lin
+ ed Lane Cedar Chest\nDeacon Bench\nDining Table and Chairs\nDrop-Leaf Bar
+  Cart\nDrop-Leaf Table\nEthan Allen\n(furniture brand)\nFurniture Pieces\
+ nItalian Gilt Nesting Tables\nOversized Butcher Block\nSide Chairs\nTea C
+ art\nGlassware\, China & Pottery\nCapodimonte\n(Italian porcelain)\nChina
+  Sets\nChristmas Glassware\nCloisonné\n(enamelware)\nCorelle\nCorningWar
+ e\nCut Glass and Crystal\nGinger Jars\nHummels\n(figurines)\nLenox\nMikas
+ a\nMilk Glass\nPfaltzgraff\nPyrex\nRoseville\n(art pottery)\nStemware\nTe
+ acups and Saucers\nKitchen & Barware\nBarware\nBrass\n(cookware/decor)\nC
+ ast Iron – Wagner\nCopper\n(cookware/decor)\nHome Decor & Lighting\nBoo
+ kends\nLinens\nPicture Frames\nStained-Glass Ceiling-Mounted Chandelier\n
+ Wall Art\nElectronics & Media\nBooks\nBose Stereo\nCameras – Canon\nEph
+ emera\n(paper collectibles\, postcards\, clippings)\nGames\nVCR\nGarage\,
+  Yard & Tools\nSnow Blower\nSome Tools\nTractor\nSeasonal\nHoliday Items
 URL:https://www.estatesales.net/NJ/Martinsville/08836/5174688
 END:VEVENT
 BEGIN:VEVENT
 UID:sale-17956-20261219@port-murray
-DTSTAMP:20261215T172026Z
+DTSTAMP:20261216T172830Z
 SUMMARY:Martinsville NJ
 DTSTART;TZID=America/New_York:20261219T090000
 DTEND;TZID=America/New_York:20261219T150000
-LOCATION:Martinsville\, NJ 08836
-DESCRIPTION:Please check back
+LOCATION:Martinsville\, NJ\, 08836
+DESCRIPTION:Furniture\nAntique Furniture Pieces\nBlanket Chests\nCedar-Lin
+ ed Lane Cedar Chest\nDeacon Bench\nDining Table and Chairs\nDrop-Leaf Bar
+  Cart\nDrop-Leaf Table\nEthan Allen\n(furniture brand)\nFurniture Pieces\
+ nItalian Gilt Nesting Tables\nOversized Butcher Block\nSide Chairs\nTea C
+ art\nGlassware\, China & Pottery\nCapodimonte\n(Italian porcelain)\nChina
+  Sets\nChristmas Glassware\nCloisonné\n(enamelware)\nCorelle\nCorningWar
+ e\nCut Glass and Crystal\nGinger Jars\nHummels\n(figurines)\nLenox\nMikas
+ a\nMilk Glass\nPfaltzgraff\nPyrex\nRoseville\n(art pottery)\nStemware\nTe
+ acups and Saucers\nKitchen & Barware\nBarware\nBrass\n(cookware/decor)\nC
+ ast Iron – Wagner\nCopper\n(cookware/decor)\nHome Decor & Lighting\nBoo
+ kends\nLinens\nPicture Frames\nStained-Glass Ceiling-Mounted Chandelier\n
+ Wall Art\nElectronics & Media\nBooks\nBose Stereo\nCameras – Canon\nEph
+ emera\n(paper collectibles\, postcards\, clippings)\nGames\nVCR\nGarage\,
+  Yard & Tools\nSnow Blower\nSome Tools\nTractor\nSeasonal\nHoliday Items
 URL:https://www.estatesales.net/NJ/Martinsville/08836/5174688
 END:VEVENT
 END:VCALENDAR

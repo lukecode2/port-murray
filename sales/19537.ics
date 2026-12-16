@@ -19,12 +19,11 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sale-19537-20261223@port-murray
-DTSTAMP:20261215T172026Z
+DTSTAMP:20261216T172830Z
 SUMMARY:248: Sports Cards\, Vintage and Modern. Pokemon\, Collectibles (Ph
  illipsburg\, NJ)
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261224
-LOCATION:271 Windmill Court
+DTSTART;TZID=America/New_York:20261223T180000
+LOCATION:271 Windmill Court\, Phillipsburg\, NJ\, 08865
 DESCRIPTION:Please Note:  Payment Links will be emailed after the auction 
  ends. All invoices will be emailed out with a secured Payment link.\n\nBu
  yers Premium: 10%\n\nDue to changes with the credit card processor\, we a

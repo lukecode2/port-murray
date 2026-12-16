@@ -1,0 +1,90 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Port Murray//Sales//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+DTSTART:20070311T020000
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20071104T020000
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:sale-19597-20261219@port-murray
+DTSTAMP:20261216T172830Z
+SUMMARY:Elegance\, Exclusives & Everything in Between!
+DTSTART;TZID=America/New_York:20261219T080000
+DTEND;TZID=America/New_York:20261219T160000
+LOCATION:Sparta\, NJ\, 07871
+DESCRIPTION:THE LUXURY TREASURE HUNT! ✨\nTWO DAYS ONLY! A SALE YOU DON'T
+  WANT TO MISS!\nShort notice\, but BIG treasures!\nTimeless Treasures Est
+ ate Sales is bringing you an incredible two-day estate sale filled with e
+ legance\, luxury\, name brands\, and a little bit of everything!\nThis ho
+ me is FULL of wonderful finds\, from beautiful high-end merchandise to ev
+ eryday treasures. Whether you're decorating your home\, searching for som
+ ething special\, adding to your collection\, or looking for that unexpect
+ ed bargain\, you won't want to miss this one!\n✨ WHAT YOU'LL FIND:\nFin
+ e Glassware & Collectibles\nLenox\nWaterford Crystal\nBlenko\nFenton\nBea
+ utiful glassware and decorative pieces\nFlatware and serving pieces\nCut 
+ Crystal\nFashion & Home Elegance\nName-brand and designer clothing\nBeaut
+ iful home décor\nSilver-leafed decorative trees\nStunning vases and deco
+ rative accents\nPaintings and artwork\nDining room table and furniture\nL
+ inens\, curtains and household textiles\nGarage & Outdoor Treasures\nLawn
+  tractor\nLeaf blowers\nWeed whackers\nMultiple tools\nGarage and outdoor
+  equipment\nAnd so much more!\nBasement Full of Surprises!\nElectronics\n
+ CDs and vinyl records\nVideo games\nHome décor and decorative accessorie
+ s\nHeaters\nCollectibles and miscellaneous treasures\nAnd that's just scr
+ atching the surface! There are treasures throughout this home\, with some
+ thing around every corner.\nFrom elegant Waterford crystal to useful gara
+ ge finds\, beautiful furnishings to vintage entertainment\, this sale tru
+ ly has a little something for everyone!\nTWO DAYS ONLY! MARK YOUR CALENDA
+ RS!\nYou never know what you'll find until you walk through the door. Com
+ e ready to explore\, shop\, and discover some incredible treasures!\nNot 
+ a sale to miss! We hope to see you there!\nTimeless Treasures Estate Sale
+ s & Cleanouts
+URL:https://www.estatesales.net/NJ/Sparta/07871/5193549
+END:VEVENT
+BEGIN:VEVENT
+UID:sale-19597-20261220@port-murray
+DTSTAMP:20261216T172830Z
+SUMMARY:Elegance\, Exclusives & Everything in Between!
+DTSTART;TZID=America/New_York:20261220T120000
+DTEND;TZID=America/New_York:20261220T160000
+LOCATION:Sparta\, NJ\, 07871
+DESCRIPTION:THE LUXURY TREASURE HUNT! ✨\nTWO DAYS ONLY! A SALE YOU DON'T
+  WANT TO MISS!\nShort notice\, but BIG treasures!\nTimeless Treasures Est
+ ate Sales is bringing you an incredible two-day estate sale filled with e
+ legance\, luxury\, name brands\, and a little bit of everything!\nThis ho
+ me is FULL of wonderful finds\, from beautiful high-end merchandise to ev
+ eryday treasures. Whether you're decorating your home\, searching for som
+ ething special\, adding to your collection\, or looking for that unexpect
+ ed bargain\, you won't want to miss this one!\n✨ WHAT YOU'LL FIND:\nFin
+ e Glassware & Collectibles\nLenox\nWaterford Crystal\nBlenko\nFenton\nBea
+ utiful glassware and decorative pieces\nFlatware and serving pieces\nCut 
+ Crystal\nFashion & Home Elegance\nName-brand and designer clothing\nBeaut
+ iful home décor\nSilver-leafed decorative trees\nStunning vases and deco
+ rative accents\nPaintings and artwork\nDining room table and furniture\nL
+ inens\, curtains and household textiles\nGarage & Outdoor Treasures\nLawn
+  tractor\nLeaf blowers\nWeed whackers\nMultiple tools\nGarage and outdoor
+  equipment\nAnd so much more!\nBasement Full of Surprises!\nElectronics\n
+ CDs and vinyl records\nVideo games\nHome décor and decorative accessorie
+ s\nHeaters\nCollectibles and miscellaneous treasures\nAnd that's just scr
+ atching the surface! There are treasures throughout this home\, with some
+ thing around every corner.\nFrom elegant Waterford crystal to useful gara
+ ge finds\, beautiful furnishings to vintage entertainment\, this sale tru
+ ly has a little something for everyone!\nTWO DAYS ONLY! MARK YOUR CALENDA
+ RS!\nYou never know what you'll find until you walk through the door. Com
+ e ready to explore\, shop\, and discover some incredible treasures!\nNot 
+ a sale to miss! We hope to see you there!\nTimeless Treasures Estate Sale
+ s & Cleanouts
+URL:https://www.estatesales.net/NJ/Sparta/07871/5193549
+END:VEVENT
+END:VCALENDAR

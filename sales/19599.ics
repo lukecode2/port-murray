@@ -18,13 +18,13 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:sale-17954-20261215@port-murray
-DTSTAMP:20261215T172026Z
-SUMMARY:Pre-Christmas Live and Online Auction
-DTSTART;TZID=America/New_York:20261215T235900
-LOCATION:Mount Bethel\, PA\, 18343
-DESCRIPTION:A fantastic auction of automobiles\, mid-century furnishings\,
-  audio equipment\, and much more.
-URL:https://www.estatesales.net/PA/Mount%20Bethel/18343/5170380
+UID:sale-19599-20261220@port-murray
+DTSTAMP:20261216T172830Z
+SUMMARY:1 Day Moving Sale
+DTSTART;TZID=America/New_York:20261220T100000
+DTEND;TZID=America/New_York:20261220T160000
+LOCATION:Morristown\, NJ\, 07960
+DESCRIPTION:Information and images will be added soon. Please check back.
+URL:https://www.estatesales.net/NJ/Morristown/07960/5193789
 END:VEVENT
 END:VCALENDAR

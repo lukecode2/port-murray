@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Port Murray//Sales//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+DTSTART:20070311T020000
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20071104T020000
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:sale-19717-20261217@port-murray
+DTSTAMP:20261216T172830Z
+SUMMARY:Massive Estate of Items: Everything Must Go—45+ Years
+DTSTART;TZID=America/New_York:20261217T090000
+DTEND;TZID=America/New_York:20261217T033000
+LOCATION:404 E Landis St\, Coopersburg\, PA\, 18036
+DESCRIPTION:Huge estate sale and cleanout featuring over 30 years of accum
+ ulated items from the home\, attic\, storage areas and more!\nEverything 
+ from vintage collectibles to brand-new\, never-used merchandise. Somethin
+ g for everyone\, whether you're a collector\, reseller\, bargain hunter o
+ r just looking for something unique.\n**Items include:**\n- Vintage toys\
+ , action figures and collectibles\n- Star Wars & Star Trek memorabilia\n-
+  Vintage and modern clothing\n- Brand-new\, unused merchandise\n- Electro
+ nics and audio equipment\n- Drums\, guitars and musical equipment\n- Viny
+ l records\, CDs and DVDs\n- Vintage magazines\n- Tools and hardware\n- Vi
+ deo games and gaming accessories\n- Board games and toys\n- Sports cards 
+ and memorabilia\n- Household items\n- And MUCH\, MUCH MORE!\nToo many ite
+ ms to photograph or list individually. Still uncovering more items as the
+  cleanout continues.\n**EVERYTHING MUST GO!**\n- Reasonable offers welcom
+ e\n- Bundle deals available\n- Bulk buyers and resellers welcome\n- No re
+ asonable offer refused
+URL:https://garagesalefinder.com/s/N9M3m/404-e-landis-st-coopersburg-pa-18
+ 036
+END:VEVENT
+END:VCALENDAR
